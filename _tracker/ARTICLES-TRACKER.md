@@ -12,7 +12,7 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 |---|---|---:|---:|
 | SAL | Sales | 5 | 0 |
 | PRS | PreSales | 7 | 0 |
-| PRC | Procurement | 4 | 0 |
+| PRC | Procurement | 5 | 0 |
 | TPR | Technical Procurement | 6 | 0 |
 | TEV | Technical Evaluation | 5 | 0 |
 | TCM | Technical Comparison | 3 | 0 |
@@ -21,9 +21,9 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 1 | 0 |
 | CNM | Sales Network / Channel Management | 1 | 0 |
-| | **Total** | **41** | **0** |
+| | **Total** | **42** | **0** |
 
-Next numbers: SAL-06, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BPR-06, SOM-02, CNM-02
+Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BPR-06, SOM-02, CNM-02
 
 ## SAL — Sales
 
@@ -55,6 +55,7 @@ Next numbers: SAL-06, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BP
 | PRC-02 | [Policy must be visible in the bidding documents](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-rules-rfp-policy-alignment) | B2G | 07 Dec 2026 | | | | | | |
 | PRC-03 | [Where the money comes from changes what you must check](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-funding-sources) | B2G | 07 Dec 2026 | | | | | | |
 | PRC-04 | [End-to-end procurement: one accountable person](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#end-to-end-procurement) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| PRC-05 | [Three quotes are not competition](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#three-quotes) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## TPR — Technical Procurement
 
