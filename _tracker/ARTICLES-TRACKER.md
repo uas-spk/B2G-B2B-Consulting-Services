@@ -21,10 +21,10 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 5 | 0 |
 | CNM | Sales Network / Channel Management | 5 | 0 |
-| PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 0 | 0 |
-| | **Total** | **57** | **0** |
+| PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 1 | 0 |
+| | **Total** | **58** | **0** |
 
-Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-01
+Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
 
 ## SAL — Sales
 
@@ -143,4 +143,6 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BP
 
 Pakistan only: written for federal procuring agencies that buy under the PPRA rules.
 
-No articles yet.
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| PPE-01 | [Before you open the technical envelope: questions every federal procuring agency should answer](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-agency-questions) | B2B + B2G (Pakistan) | 17 Dec 2026 | | | | | | |
