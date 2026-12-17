@@ -17,13 +17,13 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | TEV | Technical Evaluation | 5 | 0 |
 | TCM | Technical Comparison | 5 | 0 |
 | PRW | Proposal Writing | 5 | 0 |
-| GRW | Grant Writing | 4 | 0 |
+| GRW | Grant Writing | 5 | 0 |
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 1 | 0 |
 | CNM | Sales Network / Channel Management | 1 | 0 |
-| | **Total** | **49** | **0** |
+| | **Total** | **50** | **0** |
 
-Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-05, BPR-06, SOM-02, CNM-02
+Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-02, CNM-02
 
 ## SAL — Sales
 
@@ -106,6 +106,7 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-05, BP
 | GRW-02 | [Eligibility is not a formality](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grant-eligibility) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | GRW-03 | [Outcomes you can measure, and the ones you should not promise](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grant-outcomes) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | GRW-04 | [Grant reporting decides your next application](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grant-reporting) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| GRW-05 | [Matching funds: show them, do not just mention them](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#matching-funds) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## BPR — Bid Protest
 
