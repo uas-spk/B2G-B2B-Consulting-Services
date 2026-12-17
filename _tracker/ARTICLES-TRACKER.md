@@ -17,13 +17,13 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | TEV | Technical Evaluation | 5 | 0 |
 | TCM | Technical Comparison | 3 | 0 |
 | PRW | Proposal Writing | 3 | 0 |
-| GRW | Grant Writing | 0 | 0 |
+| GRW | Grant Writing | 1 | 0 |
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 0 | 0 |
 | CNM | Sales Network / Channel Management | 0 | 0 |
-| | **Total** | **35** | **0** |
+| | **Total** | **36** | **0** |
 
-Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-01, BPR-06, SOM-01, CNM-01
+Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BPR-06, SOM-01, CNM-01
 
 ## SAL — Sales
 
@@ -92,7 +92,9 @@ Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-01, BP
 
 ## GRW — Grant Writing
 
-No articles yet.
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| GRW-01 | [Why a winning tender writer can still lose a grant](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grant-vs-tender) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## BPR — Bid Protest
 
