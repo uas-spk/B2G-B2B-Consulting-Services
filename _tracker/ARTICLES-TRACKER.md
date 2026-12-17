@@ -20,10 +20,10 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | GRW | Grant Writing | 5 | 0 |
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 5 | 0 |
-| CNM | Sales Network / Channel Management | 2 | 0 |
-| | **Total** | **55** | **0** |
+| CNM | Sales Network / Channel Management | 3 | 0 |
+| | **Total** | **56** | **0** |
 
-Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-03
+Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-04
 
 ## SAL — Sales
 
@@ -133,5 +133,6 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BP
 | Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
 |---|---|---|---|---|---:|---:|---:|---:|---|
 | CNM-01 | [Signing a distributor is the easy part](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#signing-a-distributor) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| CNM-03 | [What a new reseller needs in the first 90 days](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#partner-first-90-days) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 | CNM-02 | [Exclusive territory: when to give it, when to refuse](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#exclusive-territory) | B2B + B2G | 17 Dec 2026 | | | | | | |
