@@ -1,0 +1,103 @@
+# Articles and LinkedIn tracker
+
+Every article on the B2G·B2B Consulting site, with its reference number and LinkedIn results.
+
+**How to update:** click the pencil icon (top right of this file), fill in the LinkedIn columns for a post, then click **Commit changes**. New articles are added here with the next number in their category.
+
+This folder starts with `_`, so it is not shown on the website. The repository itself is public.
+
+## Summary
+
+| Code | Category | Articles | Posted on LinkedIn |
+|---|---|---:|---:|
+| SAL | Sales | 2 | 0 |
+| PRS | PreSales | 7 | 0 |
+| PRC | Procurement | 4 | 0 |
+| TPR | Technical Procurement | 6 | 0 |
+| TEV | Technical Evaluation | 5 | 0 |
+| TCM | Technical Comparison | 3 | 0 |
+| PRW | Proposal Writing | 3 | 0 |
+| GRW | Grant Writing | 0 | 0 |
+| BPR | Bid Protest | 5 | 0 |
+| | **Total** | **35** | **0** |
+
+Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-01, BPR-06
+
+## SAL — Sales
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| SAL-01 | [B2B or B2G: which is the easier business?](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#b2b-vs-b2g) | B2B + B2G | 03 Dec 2026 | | | | | | |
+| SAL-02 | [Has your consultant ever sold for himself?](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#consultant-who-has-sold) | B2B + B2G | 03 Dec 2026 | | | | | | |
+
+## PRS — PreSales
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| PRS-01 | [Read the award history before you read the specification](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#award-history) | B2G | 04 Dec 2026 | | | | | | |
+| PRS-02 | [Sources Sought and RFIs: shape the tender before it is written](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#sources-sought) | B2G | 04 Dec 2026 | | | | | | |
+| PRS-03 | [Manufacturer pre-sales: get specified before the tender is written](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#oem-specified-early) | B2B + B2G | 04 Dec 2026 | | | | | | |
+| PRS-04 | [Manufacturer pre-sales: your channel wins the tender](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#oem-channel-support) | B2B + B2G | 04 Dec 2026 | | | | | | |
+| PRS-05 | [Manufacturer pre-sales: technical submittals that pass evaluation](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#oem-technical-submittals) | B2B + B2G | 04 Dec 2026 | | | | | | |
+| PRS-06 | [Manufacturer pre-sales: pricing and deal protection on tenders](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#oem-deal-protection) | B2B + B2G | 04 Dec 2026 | | | | | | |
+| PRS-07 | [A published tender is still a lead](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#published-tender-still-a-lead) | B2G | 09 Dec 2026 | | | | | | |
+
+## PRC — Procurement
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| PRC-01 | [OEM and distributor pricing: secure it before the bid closes](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#oem-pricing) | B2B + B2G | 04 Dec 2026 | | | | | | |
+| PRC-02 | [Policy must be visible in the bidding documents](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-rules-rfp-policy-alignment) | B2G | 07 Dec 2026 | | | | | | |
+| PRC-03 | [Where the money comes from changes what you must check](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-funding-sources) | B2G | 07 Dec 2026 | | | | | | |
+| PRC-04 | [End-to-end procurement: one accountable person](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#end-to-end-procurement) | B2B + B2G | 09 Dec 2026 | | | | | | |
+
+## TPR — Technical Procurement
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| TPR-01 | [You may have already lost on technical compliance](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#technical-partner) | B2B + B2G | 03 Dec 2026 | | | | | | |
+| TPR-02 | [Questions for the end user: fix the requirement first](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#end-user-questionnaire) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| TPR-03 | [The equivalence question: ask what defines an equal](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#equivalence-question) | B2G | 09 Dec 2026 | | | | | | |
+| TPR-04 | [The quote is received: five checks before you look at the price](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#quote-received-five-checks) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| TPR-05 | [Buying software for government: SaaS, simulation and design tools](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#software-procurement-government) | B2G | 09 Dec 2026 | | | | | | |
+| TPR-06 | [DLA DIBBS and NATO stock numbers: what a supplier must match](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#dibbs-nato-stock-numbers) | B2G | 09 Dec 2026 | | | | | | |
+
+## TEV — Technical Evaluation
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| TEV-01 | [Compliant is not the same as winning](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#compliant-is-not-winning) | B2G | 03 Dec 2026 | | | | | | |
+| TEV-02 | [Read the specification the way the evaluators must](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-specifications-technical-evaluation) | B2G | 07 Dec 2026 | | | | | | |
+| TEV-03 | [Meets, gap or to confirm: a compliance matrix that survives evaluation](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#compliance-matrix) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| TEV-04 | [Best value is not the lowest price: lowest evaluated cost](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#lowest-evaluated-cost) | B2G | 09 Dec 2026 | | | | | | |
+| TEV-05 | [Whole-life cost: the numbers that never appear on the quote](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#whole-life-cost) | B2B + B2G | 09 Dec 2026 | | | | | | |
+
+## TCM — Technical Comparison
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| TCM-01 | [Five ways a "brand name or equal" quote gets thrown out](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#brand-name-or-equal) | B2G | 14 Sep 2026 | | | | | | |
+| TCM-02 | [Reading a datasheet like an engineer](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#reading-a-datasheet) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| TCM-03 | [Offering an equivalent product: prove it first, then win on value](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#equivalent-on-value) | B2B + B2G | 09 Dec 2026 | | | | | | |
+
+## PRW — Proposal Writing
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| PRW-01 | [Bid/No-Bid: the ten-minute discipline](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#bid-no-bid-discipline) | B2B + B2G | 10 Sep 2026 | | | | | | |
+| PRW-02 | [Write to the scoresheet, not the brochure](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#write-to-the-scoresheet) | B2B + B2G | 03 Dec 2026 | | | | | | |
+| PRW-03 | [How to write a clarification question the buyer has to answer](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#clarification-question) | B2G | 09 Dec 2026 | | | | | | |
+
+## GRW — Grant Writing
+
+No articles yet.
+
+## BPR — Bid Protest
+
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| BPR-01 | [The debrief: the most valuable document you never asked for](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#debrief) | B2G | 04 Dec 2026 | | | | | | |
+| BPR-02 | [When things go wrong: evaluation scenarios and the grievance clock](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-evaluation-scenarios-grievances) | B2G | 07 Dec 2026 | | | | | | |
+| BPR-03 | [When is a bid protest worth filing? Four grounds that hold up](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#when-to-protest) | B2G | 09 Dec 2026 | | | | | | |
+| BPR-04 | [Build the protest file before you need it](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#protest-file) | B2G | 09 Dec 2026 | | | | | | |
+| BPR-05 | [From the other side of the table: what a grievance committee looks for](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grievance-committee-view) | B2G | 09 Dec 2026 | | | | | | |
