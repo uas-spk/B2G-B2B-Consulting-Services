@@ -95,7 +95,7 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BP
 |---|---|---|---|---|---:|---:|---:|---:|---|
 | PRW-01 | [Bid/No-Bid: the ten-minute discipline](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#bid-no-bid-discipline) | B2B + B2G | 10 Sep 2026 | | | | | | |
 | PRW-02 | [Write to the scoresheet, not the brochure](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#write-to-the-scoresheet) | B2B + B2G | 03 Dec 2026 | | | | | | |
-| PRW-03 | [How to write a clarification question the buyer has to answer](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#clarification-question) | B2G | 09 Dec 2026 | | | | | | |
+| PRW-03 | [How to write a clarification question the buyer has to answer](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#clarification-question) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | PRW-05 | [Win themes: say it once, where it scores](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#win-themes) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## GRW — Grant Writing
