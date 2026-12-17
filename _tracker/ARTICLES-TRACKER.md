@@ -19,11 +19,11 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | PRW | Proposal Writing | 3 | 0 |
 | GRW | Grant Writing | 1 | 0 |
 | BPR | Bid Protest | 5 | 0 |
-| SOM | Sales Team & Operations Management | 0 | 0 |
+| SOM | Sales Team & Operations Management | 1 | 0 |
 | CNM | Sales Network / Channel Management | 0 | 0 |
-| | **Total** | **36** | **0** |
+| | **Total** | **37** | **0** |
 
-Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BPR-06, SOM-01, CNM-01
+Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BPR-06, SOM-02, CNM-01
 
 ## SAL — Sales
 
@@ -108,7 +108,9 @@ Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BP
 
 ## SOM — Sales Team & Operations Management
 
-No articles yet.
+| Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| SOM-01 | [Your CRM is full and your forecast is still wrong](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#crm-forecast) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## CNM — Sales Network / Channel Management
 
