@@ -19,9 +19,11 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | PRW | Proposal Writing | 3 | 0 |
 | GRW | Grant Writing | 0 | 0 |
 | BPR | Bid Protest | 5 | 0 |
+| SOM | Sales Team & Operations Management | 0 | 0 |
+| CNM | Sales Network / Channel Management | 0 | 0 |
 | | **Total** | **35** | **0** |
 
-Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-01, BPR-06
+Next numbers: SAL-03, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-01, BPR-06, SOM-01, CNM-01
 
 ## SAL — Sales
 
@@ -101,3 +103,11 @@ No articles yet.
 | BPR-03 | [When is a bid protest worth filing? Four grounds that hold up](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#when-to-protest) | B2G | 09 Dec 2026 | | | | | | |
 | BPR-04 | [Build the protest file before you need it](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#protest-file) | B2G | 09 Dec 2026 | | | | | | |
 | BPR-05 | [From the other side of the table: what a grievance committee looks for](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grievance-committee-view) | B2G | 09 Dec 2026 | | | | | | |
+
+## SOM — Sales Team & Operations Management
+
+No articles yet.
+
+## CNM — Sales Network / Channel Management
+
+No articles yet.
