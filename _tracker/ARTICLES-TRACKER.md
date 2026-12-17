@@ -19,11 +19,11 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | PRW | Proposal Writing | 5 | 0 |
 | GRW | Grant Writing | 5 | 0 |
 | BPR | Bid Protest | 5 | 0 |
-| SOM | Sales Team & Operations Management | 4 | 0 |
+| SOM | Sales Team & Operations Management | 5 | 0 |
 | CNM | Sales Network / Channel Management | 1 | 0 |
-| | **Total** | **53** | **0** |
+| | **Total** | **54** | **0** |
 
-Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-05, CNM-02
+Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-02
 
 ## SAL — Sales
 
@@ -126,6 +126,7 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BP
 | SOM-02 | [Hiring your first government salesperson](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#first-government-salesperson) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SOM-03 | [Sales targets your team actually believes](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#targets-people-believe) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SOM-04 | [Sales and proposals should sit at the same table](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#bid-desk) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| SOM-05 | [The sales report your CEO actually reads](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#one-page-sales-report) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## CNM — Sales Network / Channel Management
 
