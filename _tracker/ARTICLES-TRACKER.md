@@ -17,13 +17,13 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | TEV | Technical Evaluation | 5 | 0 |
 | TCM | Technical Comparison | 5 | 0 |
 | PRW | Proposal Writing | 5 | 0 |
-| GRW | Grant Writing | 1 | 0 |
+| GRW | Grant Writing | 2 | 0 |
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 1 | 0 |
 | CNM | Sales Network / Channel Management | 1 | 0 |
-| | **Total** | **46** | **0** |
+| | **Total** | **47** | **0** |
 
-Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-02, BPR-06, SOM-02, CNM-02
+Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-03, BPR-06, SOM-02, CNM-02
 
 ## SAL — Sales
 
@@ -103,6 +103,7 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-02, BP
 | Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
 |---|---|---|---|---|---:|---:|---:|---:|---|
 | GRW-01 | [Why a winning tender writer can still lose a grant](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grant-vs-tender) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| GRW-02 | [Eligibility is not a formality](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grant-eligibility) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## BPR — Bid Protest
 
