@@ -10,7 +10,7 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 
 | Code | Category | Articles | Posted on LinkedIn |
 |---|---|---:|---:|
-| SAL | Sales | 4 | 0 |
+| SAL | Sales | 5 | 0 |
 | PRS | PreSales | 7 | 0 |
 | PRC | Procurement | 4 | 0 |
 | TPR | Technical Procurement | 6 | 0 |
@@ -21,9 +21,9 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 1 | 0 |
 | CNM | Sales Network / Channel Management | 1 | 0 |
-| | **Total** | **40** | **0** |
+| | **Total** | **41** | **0** |
 
-Next numbers: SAL-05, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BPR-06, SOM-02, CNM-02
+Next numbers: SAL-06, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BPR-06, SOM-02, CNM-02
 
 ## SAL — Sales
 
@@ -33,6 +33,7 @@ Next numbers: SAL-05, PRS-08, PRC-05, TPR-07, TEV-06, TCM-04, PRW-04, GRW-02, BP
 | SAL-02 | [Has your consultant ever sold for himself?](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#consultant-who-has-sold) | B2B + B2G | 03 Dec 2026 | | | | | | |
 | SAL-03 | [Why the government buyer won't call you back](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#buyer-wont-call-back) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SAL-04 | [Your buyer has to defend the purchase. Give them the words.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#give-them-the-justification) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| SAL-05 | [The account you won last year is the one a competitor is chasing now](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#last-years-win) | B2B + B2G | 17 Dec 2026 | | | | | | |
 
 ## PRS — PreSales
 
