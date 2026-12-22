@@ -83,3 +83,4 @@ body *:not(code):not(pre):not(svg):not(path){font-family:"Inter","Segoe UI",syst
 .cx-tgrid h3{font-size:17px;margin:0 0 6px}.cx-tgrid p{margin:0 0 14px;line-height:1.55}.cx-tgrid ul{margin:0;padding-left:20px;line-height:1.7}
 .cx-tp .cx-stages{grid-template-columns:1fr 1fr}
 .cx-tabsec{margin-top:18px}
+header .wrap{max-width:1200px!important}.brand{white-space:nowrap}
