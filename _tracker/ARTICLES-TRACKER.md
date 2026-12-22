@@ -27,7 +27,7 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
 
 
-## New infographic format (buyer vs supplier, B2B and B2G, interactive stages)
+## New infographic format (all 62 articles: buyer vs supplier, B2B and B2G, interactive stages)
 
 Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an interactive stage view on the site with a "next step" and a paid-call button per stage, a B2B vs B2G box in the text, and client search terms.
 
@@ -47,6 +47,54 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | CNM-03 | [a/partner-first-90-days.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/partner-first-90-days.html) | images/cnm-03.png | not yet |
 | CNM-04 | [a/partner-selling-competitor.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/partner-selling-competitor.html) | images/cnm-04.png | not yet |
 | CNM-05 | [a/integrators-vs-distributors.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/integrators-vs-distributors.html) | images/cnm-05.png | not yet |
+| SAL-01 | [a/b2b-vs-b2g.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/b2b-vs-b2g.html) | images/sal-01.png | not yet |
+| SAL-02 | [a/consultant-who-has-sold.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/consultant-who-has-sold.html) | images/sal-02.png | not yet |
+| PRS-01 | [a/award-history.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/award-history.html) | images/prs-01.png | not yet |
+| PRS-02 | [a/sources-sought.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/sources-sought.html) | images/prs-02.png | not yet |
+| PRS-03 | [a/oem-specified-early.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/oem-specified-early.html) | images/prs-03.png | not yet |
+| PRS-04 | [a/oem-channel-support.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/oem-channel-support.html) | images/prs-04.png | not yet |
+| PRS-05 | [a/oem-technical-submittals.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/oem-technical-submittals.html) | images/prs-05.png | not yet |
+| PRS-06 | [a/oem-deal-protection.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/oem-deal-protection.html) | images/prs-06.png | not yet |
+| PRS-07 | [a/published-tender-still-a-lead.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/published-tender-still-a-lead.html) | images/prs-07.png | not yet |
+| PRC-01 | [a/oem-pricing.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/oem-pricing.html) | images/prc-01.png | not yet |
+| PRC-02 | [a/ppra-rules-rfp-policy-alignment.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-rules-rfp-policy-alignment.html) | images/prc-02.png | not yet |
+| PRC-03 | [a/ppra-funding-sources.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-funding-sources.html) | images/prc-03.png | not yet |
+| PRC-04 | [a/end-to-end-procurement.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/end-to-end-procurement.html) | images/prc-04.png | not yet |
+| PRC-05 | [a/three-quotes.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/three-quotes.html) | images/prc-05.png | not yet |
+| TPR-01 | [a/technical-partner.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/technical-partner.html) | images/tpr-01.png | not yet |
+| TPR-02 | [a/end-user-questionnaire.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/end-user-questionnaire.html) | images/tpr-02.png | not yet |
+| TPR-03 | [a/equivalence-question.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/equivalence-question.html) | images/tpr-03.png | not yet |
+| TPR-04 | [a/quote-received-five-checks.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/quote-received-five-checks.html) | images/tpr-04.png | not yet |
+| TPR-05 | [a/software-procurement-government.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/software-procurement-government.html) | images/tpr-05.png | not yet |
+| TPR-06 | [a/dibbs-nato-stock-numbers.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/dibbs-nato-stock-numbers.html) | images/tpr-06.png | not yet |
+| TEV-01 | [a/compliant-is-not-winning.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/compliant-is-not-winning.html) | images/tev-01.png | not yet |
+| TEV-02 | [a/ppra-specifications-technical-evaluation.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-specifications-technical-evaluation.html) | images/tev-02.png | not yet |
+| TEV-03 | [a/compliance-matrix.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/compliance-matrix.html) | images/tev-03.png | not yet |
+| TEV-04 | [a/lowest-evaluated-cost.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/lowest-evaluated-cost.html) | images/tev-04.png | not yet |
+| TEV-05 | [a/whole-life-cost.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/whole-life-cost.html) | images/tev-05.png | not yet |
+| TCM-01 | [a/brand-name-or-equal.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/brand-name-or-equal.html) | images/tcm-01.png | not yet |
+| TCM-02 | [a/reading-a-datasheet.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/reading-a-datasheet.html) | images/tcm-02.png | not yet |
+| TCM-03 | [a/equivalent-on-value.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/equivalent-on-value.html) | images/tcm-03.png | not yet |
+| TCM-04 | [a/comparison-table.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/comparison-table.html) | images/tcm-04.png | not yet |
+| TCM-05 | [a/datasheets-disagree.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/datasheets-disagree.html) | images/tcm-05.png | not yet |
+| PRW-01 | [a/bid-no-bid-discipline.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/bid-no-bid-discipline.html) | images/prw-01.png | not yet |
+| PRW-02 | [a/write-to-the-scoresheet.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/write-to-the-scoresheet.html) | images/prw-02.png | not yet |
+| PRW-03 | [a/clarification-question.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/clarification-question.html) | images/prw-03.png | not yet |
+| GRW-01 | [a/grant-vs-tender.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/grant-vs-tender.html) | images/grw-01.png | not yet |
+| GRW-02 | [a/grant-eligibility.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/grant-eligibility.html) | images/grw-02.png | not yet |
+| GRW-03 | [a/grant-outcomes.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/grant-outcomes.html) | images/grw-03.png | not yet |
+| GRW-04 | [a/grant-reporting.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/grant-reporting.html) | images/grw-04.png | not yet |
+| GRW-05 | [a/matching-funds.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/matching-funds.html) | images/grw-05.png | not yet |
+| BPR-01 | [a/debrief.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/debrief.html) | images/bpr-01.png | not yet |
+| BPR-02 | [a/ppra-evaluation-scenarios-grievances.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-evaluation-scenarios-grievances.html) | images/bpr-02.png | not yet |
+| BPR-03 | [a/when-to-protest.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/when-to-protest.html) | images/bpr-03.png | not yet |
+| BPR-04 | [a/protest-file.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/protest-file.html) | images/bpr-04.png | not yet |
+| BPR-05 | [a/grievance-committee-view.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/grievance-committee-view.html) | images/bpr-05.png | not yet |
+| SOM-01 | [a/crm-forecast.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/crm-forecast.html) | images/som-01.png | not yet |
+| SOM-02 | [a/first-government-salesperson.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/first-government-salesperson.html) | images/som-02.png | not yet |
+| SOM-03 | [a/targets-people-believe.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/targets-people-believe.html) | images/som-03.png | not yet |
+| SOM-04 | [a/bid-desk.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/bid-desk.html) | images/som-04.png | yes |
+| SOM-05 | [a/one-page-sales-report.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/one-page-sales-report.html) | images/som-05.png | not yet |
 
 ## SAL — Sales
 
