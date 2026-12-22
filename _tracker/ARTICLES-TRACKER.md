@@ -10,10 +10,10 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 
 | Code | Category | Articles | Posted on LinkedIn |
 |---|---|---:|---:|
-| SAL | Sales | 5 | 0 |
+| SAL | Sales | 6 | 0 |
 | PRS | PreSales | 7 | 0 |
-| PRC | Procurement | 5 | 0 |
-| TPR | Technical Procurement | 6 | 0 |
+| PRC | Procurement | 6 | 0 |
+| TPR | Technical Procurement | 7 | 0 |
 | TEV | Technical Evaluation | 5 | 0 |
 | TCM | Technical Comparison | 5 | 0 |
 | PRW | Proposal Writing | 4 | 0 |
@@ -22,9 +22,9 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | SOM | Sales Team & Operations Management | 5 | 1 |
 | CNM | Sales Network / Channel Management | 5 | 0 |
 | PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 1 | 0 |
-| | **Total** | **58** | **1** |
+| | **Total** | **61** | **1** |
 
-Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
+Next numbers: SAL-07, PRS-08, PRC-07, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
 
 ## SAL — Sales
 
@@ -35,6 +35,7 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BP
 | SAL-03 | [Why the government buyer won't call you back](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#buyer-wont-call-back) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SAL-04 | [Your buyer has to defend the purchase. Give them the words.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#give-them-the-justification) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SAL-05 | [The account you won last year is the one a competitor is chasing now](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#last-years-win) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| SAL-06 | [The engineer said yes. Procurement had not started.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#budgetary-quote) | B2B + B2G | 22 Dec 2026 | | | | | | |
 
 ## PRS — PreSales
 
@@ -57,6 +58,7 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BP
 | PRC-03 | [Where the money comes from changes what you must check](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-funding-sources) | B2B + B2G | 07 Dec 2026 | | | | | | |
 | PRC-04 | [End-to-end procurement: one accountable person](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#end-to-end-procurement) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | PRC-05 | [Three quotes are not competition](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#three-quotes) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| PRC-06 | [The lowest bid is not the lowest price until the last change order](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#change-orders) | B2B + B2G | 22 Dec 2026 | | | | | | |
 
 ## TPR — Technical Procurement
 
@@ -68,6 +70,7 @@ Next numbers: SAL-06, PRS-08, PRC-06, TPR-07, TEV-06, TCM-06, PRW-06, GRW-06, BP
 | TPR-04 | [The quote is received: five checks before you look at the price](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#quote-received-five-checks) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TPR-05 | [Buying software for government: SaaS, simulation and design tools](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#software-procurement-government) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TPR-06 | [DLA DIBBS and NATO stock numbers: what a supplier must match](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#dibbs-nato-stock-numbers) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| TPR-07 | [Delivered is not accepted](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#delivered-not-accepted) | B2B + B2G | 22 Dec 2026 | | | | | | |
 
 ## TEV — Technical Evaluation
 
