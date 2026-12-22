@@ -12,7 +12,7 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 |---|---|---:|---:|
 | SAL | Sales | 6 | 0 |
 | PRS | PreSales | 7 | 0 |
-| PRC | Procurement | 6 | 0 |
+| PRC | Procurement | 7 | 0 |
 | TPR | Technical Procurement | 7 | 0 |
 | TEV | Technical Evaluation | 5 | 0 |
 | TCM | Technical Comparison | 5 | 0 |
@@ -22,9 +22,9 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | SOM | Sales Team & Operations Management | 5 | 1 |
 | CNM | Sales Network / Channel Management | 5 | 0 |
 | PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 1 | 0 |
-| | **Total** | **61** | **1** |
+| | **Total** | **62** | **1** |
 
-Next numbers: SAL-07, PRS-08, PRC-07, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
+Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
 
 ## SAL — Sales
 
@@ -59,6 +59,7 @@ Next numbers: SAL-07, PRS-08, PRC-07, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BP
 | PRC-04 | [End-to-end procurement: one accountable person](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#end-to-end-procurement) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | PRC-05 | [Three quotes are not competition](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#three-quotes) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | PRC-06 | [The lowest bid is not the lowest price until the last change order](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#change-orders) | B2B + B2G | 22 Dec 2026 | | | | | | |
+| PRC-07 | [Change orders, then cancellation: the money decides who was right](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#cancellation-after-change-orders) | B2B + B2G | 22 Dec 2026 | | | | | | |
 
 ## TPR — Technical Procurement
 
