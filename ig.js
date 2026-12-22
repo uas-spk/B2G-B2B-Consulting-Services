@@ -1,0 +1,35 @@
+/* Interactive buyer-vs-supplier workflow. Reads data-ig JSON on figure.igx; the PNG stays as the no-script fallback. */
+(function(){
+  var css='.igw{border:1px solid var(--line,#E4DFD4);border-radius:12px;background:#fff;padding:16px;margin:18px 0;font-size:15.5px;line-height:1.45}'+
+  '.igw .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.igw .tab{flex:1 1 120px;border:1.5px solid var(--line,#E4DFD4);background:var(--paper,#FBF9F5);border-radius:8px;padding:8px 10px;cursor:pointer;font:inherit;font-size:14px;font-weight:600;color:var(--ink,#1C2B4A);text-align:left}'+
+  '.igw .tab b{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--ink,#1C2B4A);color:#fff;text-align:center;line-height:22px;font-size:12.5px;margin-right:6px}'+
+  '.igw .tab.hot b{background:#ef476f}.igw .tab[aria-selected=true]{border-color:var(--ink,#1C2B4A);background:var(--ink,#1C2B4A);color:#fff}.igw .tab[aria-selected=true] b{background:#fff;color:var(--ink,#1C2B4A)}'+
+  '.igw .lanes{display:flex;gap:10px;flex-wrap:wrap}.igw .ln{flex:1 1 240px;border-radius:10px;padding:12px 14px;background:var(--paper,#FBF9F5)}'+
+  '.igw .ln.a{border-left:5px solid #2ec4b6}.igw .ln.b{border-left:5px solid #B9862B}.igw .who{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted,#5C6478)}'+
+  '.igw .ln strong{display:block;font-size:17px;margin:4px 0 2px}.igw .warn{margin-top:10px;font-size:13.5px;color:#b3294d;font-weight:600}'+
+  '.igw .nav{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px;flex-wrap:wrap}.igw .nav button{font:inherit;font-size:14px;border:1.5px solid var(--ink,#1C2B4A);background:#fff;color:var(--ink,#1C2B4A);border-radius:20px;padding:5px 14px;cursor:pointer}'+
+  '.igw .nav a{font-size:14px}.igw .hd{font-weight:700;margin-bottom:10px}';
+  function strip(h){var d=document.createElement('div');d.innerHTML=h.replace(/<br\s*\/?>/gi,' ');return d.textContent;}
+  function init(){
+    var figs=document.querySelectorAll('figure.igx[data-ig]');if(!figs.length)return;
+    var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+    figs.forEach(function(f){
+      var g;try{g=JSON.parse(f.getAttribute('data-ig'));}catch(e){return;}
+      var img=f.querySelector('img');var src=img?img.getAttribute('src'):'';
+      var w=document.createElement('div');w.className='igw';
+      var i=0,n=g.st.length;
+      w.innerHTML='<div class="hd">'+strip(g.h1)+' <span style="font-weight:400;color:var(--muted,#5C6478)">Tap a stage.</span></div><div class="tabs" role="tablist"></div><div class="panel"></div>'+
+        '<div class="nav"><span><button type="button" data-d="-1">&larr; Previous</button> <button type="button" data-d="1">Next &rarr;</button></span>'+(src?'<a href="'+src+'" target="_blank" rel="noopener">Full infographic (image)</a>':'')+'</div>';
+      var tabs=w.querySelector('.tabs'),panel=w.querySelector('.panel');
+      g.st.forEach(function(s,k){var b=document.createElement('button');b.type='button';b.className='tab'+(s[1]?' hot':'');b.setAttribute('role','tab');b.innerHTML='<b>'+(k+1)+'</b>'+s[0];b.onclick=function(){show(k);};tabs.appendChild(b);});
+      function show(k){i=(k+n)%n;var s=g.st[i];
+        tabs.querySelectorAll('.tab').forEach(function(t,j){t.setAttribute('aria-selected',j===i?'true':'false');});
+        panel.innerHTML='<div class="lanes"><div class="ln a"><div class="who">'+g.la[1]+'</div><strong>'+s[2]+'</strong>'+s[3]+'</div><div class="ln b"><div class="who">'+g.lb[1]+'</div><strong>'+s[4]+'</strong>'+s[5]+'</div></div>'+(s[1]?'<div class="warn">This is the stage where most deals or contracts go wrong.</div>':'');}
+      w.querySelectorAll('.nav button').forEach(function(b){b.onclick=function(){show(i+parseInt(b.getAttribute('data-d'),10));};});
+      show(0);
+      if(img)img.style.display='none';
+      f.insertBefore(w,f.firstChild);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
