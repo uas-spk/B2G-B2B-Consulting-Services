@@ -70,3 +70,16 @@ body *:not(code):not(pre):not(svg):not(path){font-family:"Inter","Segoe UI",syst
 .ddm a small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:1px}
 .ddm a.all{display:block;color:var(--blue)!important;border-top:1px solid var(--line);margin-top:6px;border-radius:0;padding-top:10px}
 @media(max-width:760px){.bar{flex-wrap:wrap}.mnav{width:100%}.dd{position:static}.ddm{left:12px;right:12px;width:auto}}
+/* B2B / B2G tabs on service pages */
+.cx-tabsec{margin-top:26px;scroll-margin-top:80px}
+.cx-tabs{display:flex;gap:0;border-bottom:2px solid var(--line)}
+.cx-tab{flex:1;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:14px 10px 12px;font:inherit;font-size:22px;font-weight:800;color:#8a8a8a;cursor:pointer;text-align:center}
+.cx-tab small{display:block;font-size:13.5px;font-weight:500;margin-top:2px}
+.cx-tab[aria-selected=true]{color:var(--blue);border-bottom-color:var(--blue)}
+.cx-tab:hover{color:var(--blue)}
+.cx-tp{padding:20px 0 6px}
+.cx-tgrid{display:grid;grid-template-columns:1fr 1.4fr;gap:26px}
+@media(max-width:760px){.cx-tgrid{grid-template-columns:1fr}}
+.cx-tgrid h3{font-size:17px;margin:0 0 6px}.cx-tgrid p{margin:0 0 14px;line-height:1.55}.cx-tgrid ul{margin:0;padding-left:20px;line-height:1.7}
+.cx-tp .cx-stages{grid-template-columns:1fr 1fr}
+.cx-tabsec{margin-top:18px}
