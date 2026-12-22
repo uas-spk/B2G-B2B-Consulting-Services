@@ -21,13 +21,13 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 5 | 1 |
 | CNM | Sales Network / Channel Management | 5 | 0 |
-| PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 11 | 0 |
-| | **Total** | **72** | **1** |
+| PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 16 | 0 |
+| | **Total** | **77** | **1** |
 
-Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-12
+Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-17
 
 
-## New infographic format (all 72 articles: buyer vs supplier, B2B and B2G, interactive stages)
+## New infographic format (all 77 articles: buyer vs supplier, B2B and B2G, interactive stages)
 
 Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an interactive stage view on the site with a "next step" and a paid-call button per stage, a B2B vs B2G box in the text, and client search terms.
 
@@ -44,6 +44,11 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PPE-09 | [Above PKR 500 million, someone outside now rates your contract performance](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-performance-evaluation) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
 | PPE-10 | [Direct contracting with state-owned entities: allowed, but with limits that bite](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-direct-contracting-soe) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
 | PPE-11 | [2004 or 2026 Rules? Check the start date before you argue](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-transition-2004-2026) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-17 | [One envelope or two? Choosing the bidding procedure under Rule 28](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-bidding-procedure) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-13 | [Lots, not splitting: dividing a requirement without breaking Rule 16](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-lots-not-splitting) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-14 | [Only one responsive bid: proceed, but prove the price](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-single-responsive-bid) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-15 | [Eligibility criteria that shut out good bidders](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-eligibility-conditions) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-16 | [Standard bidding documents: skip them and the tender may not stand](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-standard-bidding-documents) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
 | PRW-05 | [a/win-themes.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-themes.html) | images/prw-05.png | not yet |
 | SAL-03 | [a/buyer-wont-call-back.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/buyer-wont-call-back.html) | images/sal-03.png | to confirm |
 | SAL-04 | [a/give-them-the-justification.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/give-them-the-justification.html) | images/sal-04.png | not yet |
@@ -115,6 +120,11 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PPE-09 | [a/ppra-performance-evaluation.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-performance-evaluation.html) | images/ppe-09.png | not yet |
 | PPE-10 | [a/ppra-direct-contracting-soe.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-direct-contracting-soe.html) | images/ppe-10.png | not yet |
 | PPE-11 | [a/ppra-transition-2004-2026.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-transition-2004-2026.html) | images/ppe-11.png | not yet |
+| PPE-12 | [a/ppra-bidding-procedure.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-bidding-procedure.html) | images/ppe-12.png | not yet |
+| PPE-13 | [a/ppra-lots-not-splitting.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-lots-not-splitting.html) | images/ppe-13.png | not yet |
+| PPE-14 | [a/ppra-single-responsive-bid.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-single-responsive-bid.html) | images/ppe-14.png | not yet |
+| PPE-15 | [a/ppra-eligibility-conditions.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-eligibility-conditions.html) | images/ppe-15.png | not yet |
+| PPE-16 | [a/ppra-standard-bidding-documents.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-standard-bidding-documents.html) | images/ppe-16.png | not yet |
 
 ## SAL — Sales
 
