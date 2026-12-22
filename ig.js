@@ -8,7 +8,9 @@
   '.igw .ln.a{border-left:5px solid #2ec4b6}.igw .ln.b{border-left:5px solid #B9862B}.igw .who{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted,#5C6478)}'+
   '.igw .ln strong{display:block;font-size:17px;margin:4px 0 2px}.igw .warn{margin-top:10px;font-size:13.5px;color:#b3294d;font-weight:600}'+
   '.igw .nav{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px;flex-wrap:wrap}.igw .nav button{font:inherit;font-size:14px;border:1.5px solid var(--ink,#1C2B4A);background:#fff;color:var(--ink,#1C2B4A);border-radius:20px;padding:5px 14px;cursor:pointer}'+
-  '.igw .nav a{font-size:14px}.igw .hd{font-weight:700;margin-bottom:10px}';
+  '.igw .nav a{font-size:14px}.igw .hd{font-weight:700;margin-bottom:10px}'+
+  '.igw .next{margin-top:12px;padding:10px 14px;border:1px dashed var(--line,#E4DFD4);border-radius:10px;font-size:14.5px}.igw .next b{color:var(--ink,#1C2B4A)}'+
+  '.igw .help{display:inline-block;margin-top:10px;background:#B9862B;color:#fff!important;font-weight:700;font-size:14.5px;padding:8px 16px;border-radius:20px;text-decoration:none}';
   function strip(h){var d=document.createElement('div');d.innerHTML=h.replace(/<br\s*\/?>/gi,' ');return d.textContent;}
   function init(){
     var figs=document.querySelectorAll('figure.igx[data-ig]');if(!figs.length)return;
@@ -18,13 +20,15 @@
       var img=f.querySelector('img');var src=img?img.getAttribute('src'):'';
       var w=document.createElement('div');w.className='igw';
       var i=0,n=g.st.length;
-      w.innerHTML='<div class="hd">'+strip(g.h1)+' <span style="font-weight:400;color:var(--muted,#5C6478)">Tap a stage.</span></div><div class="tabs" role="tablist"></div><div class="panel"></div>'+
+      w.innerHTML='<div class="hd">'+strip(g.h1)+' <span style="font-weight:400;color:var(--muted,#5C6478)">Where are you now? Tap your stage.</span></div><div class="tabs" role="tablist"></div><div class="panel"></div>'+
         '<div class="nav"><span><button type="button" data-d="-1">&larr; Previous</button> <button type="button" data-d="1">Next &rarr;</button></span>'+(src?'<a href="'+src+'" target="_blank" rel="noopener">Full infographic (image)</a>':'')+'</div>';
       var tabs=w.querySelector('.tabs'),panel=w.querySelector('.panel');
       g.st.forEach(function(s,k){var b=document.createElement('button');b.type='button';b.className='tab'+(s[1]?' hot':'');b.setAttribute('role','tab');b.innerHTML='<b>'+(k+1)+'</b>'+s[0];b.onclick=function(){show(k);};tabs.appendChild(b);});
       function show(k){i=(k+n)%n;var s=g.st[i];
         tabs.querySelectorAll('.tab').forEach(function(t,j){t.setAttribute('aria-selected',j===i?'true':'false');});
-        panel.innerHTML='<div class="lanes"><div class="ln a"><div class="who">'+g.la[1]+'</div><strong>'+s[2]+'</strong>'+s[3]+'</div><div class="ln b"><div class="who">'+g.lb[1]+'</div><strong>'+s[4]+'</strong>'+s[5]+'</div></div>'+(s[1]?'<div class="warn">This is the stage where most deals or contracts go wrong.</div>':'');}
+        panel.innerHTML='<div class="lanes"><div class="ln a"><div class="who">'+g.la[1]+'</div><strong>'+s[2]+'</strong>'+s[3]+'</div><div class="ln b"><div class="who">'+g.lb[1]+'</div><strong>'+s[4]+'</strong>'+s[5]+'</div></div>'+(s[1]?'<div class="warn">This is the stage where most deals or contracts go wrong.</div>':'')+
+          '<div class="next">'+(i<n-1?'<b>Next stage: '+g.st[i+1][0]+'.</b> '+g.la[1]+': '+g.st[i+1][2]+'. '+g.lb[1]+': '+g.st[i+1][4]+'.':'<b>Last stage.</b> Have your case reviewed before you sign, settle or re-bid.')+'</div>'+
+          '<a class="help" href="mailto:umersidiqii@gmail.com?subject='+encodeURIComponent((g.ref||'')+' - help at stage '+(i+1)+': '+s[0])+'">Get expert help at this stage (paid call)</a>';}
       w.querySelectorAll('.nav button').forEach(function(b){b.onclick=function(){show(i+parseInt(b.getAttribute('data-d'),10));};});
       show(0);
       if(img)img.style.display='none';

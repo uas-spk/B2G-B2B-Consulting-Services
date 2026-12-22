@@ -26,6 +26,28 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 
 Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
 
+
+## New infographic format (buyer vs supplier, B2B and B2G, interactive stages)
+
+Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an interactive stage view on the site with a "next step" and a paid-call button per stage, a B2B vs B2G box in the text, and client search terms.
+
+| Ref | Article page | LinkedIn image | LinkedIn posted |
+|---|---|---|---|
+| PPE-01 | [a/ppra-agency-questions.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-agency-questions.html) | images/ppe-01.png | not yet |
+| PRW-05 | [a/win-themes.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-themes.html) | images/prw-05.png | not yet |
+| SAL-03 | [a/buyer-wont-call-back.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/buyer-wont-call-back.html) | images/sal-03.png | to confirm |
+| SAL-04 | [a/give-them-the-justification.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/give-them-the-justification.html) | images/sal-04.png | not yet |
+| SAL-05 | [a/last-years-win.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/last-years-win.html) | images/sal-05.png | to confirm |
+| SAL-06 | [a/budgetary-quote.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/budgetary-quote.html) | images/sal-06.png | not yet |
+| PRC-06 | [a/change-orders.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/change-orders.html) | images/prc-06.png | not yet |
+| PRC-07 | [a/cancellation-after-change-orders.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/cancellation-after-change-orders.html) | images/prc-07.png | not yet |
+| TPR-07 | [a/delivered-not-accepted.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/delivered-not-accepted.html) | images/tpr-07.png | not yet |
+| CNM-01 | [a/signing-a-distributor.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/signing-a-distributor.html) | images/cnm-01.png | to confirm |
+| CNM-02 | [a/exclusive-territory.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/exclusive-territory.html) | images/cnm-02.png | not yet |
+| CNM-03 | [a/partner-first-90-days.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/partner-first-90-days.html) | images/cnm-03.png | not yet |
+| CNM-04 | [a/partner-selling-competitor.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/partner-selling-competitor.html) | images/cnm-04.png | not yet |
+| CNM-05 | [a/integrators-vs-distributors.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/integrators-vs-distributors.html) | images/cnm-05.png | not yet |
+
 ## SAL — Sales
 
 | Ref | Article | Market | Published | LinkedIn posted | Impressions | Reactions | Comments | Reposts | Notes |
