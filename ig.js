@@ -4,16 +4,16 @@
   '.igw .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.igw .tab{flex:1 1 120px;border:1.5px solid var(--line,#E4DFD4);background:var(--paper,#FBF9F5);border-radius:8px;padding:8px 10px;cursor:pointer;font:inherit;font-size:14px;font-weight:600;color:var(--ink,#1C2B4A);text-align:left}'+
   '.igw .tab b{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--ink,#1C2B4A);color:#fff;text-align:center;line-height:22px;font-size:12.5px;margin-right:6px}'+
   '.igw .tab{position:relative;padding-right:24px;transition:transform .15s,box-shadow .15s}.igw .tab:after{content:"\\203A";position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:18px;opacity:.55}.igw .tab:hover{transform:translateY(-1px);box-shadow:0 2px 6px rgba(0,0,0,.12)}'+
-  '@keyframes igp{0%,100%{box-shadow:0 0 0 0 rgba(185,134,43,.0)}50%{box-shadow:0 0 0 4px rgba(185,134,43,.35)}}.igw.hint .tab:not([aria-selected=true]){animation:igp 1.6s ease-in-out 3}'+
+  '@keyframes igp{0%,100%{box-shadow:0 0 0 0 rgba(10,102,194,.0)}50%{box-shadow:0 0 0 4px rgba(10,102,194,.35)}}.igw.hint .tab:not([aria-selected=true]){animation:igp 1.6s ease-in-out 3}'+
   '.igw .prog{font-size:13px;color:var(--muted,#5C6478);margin:-4px 0 10px}.igw .prog i{display:inline-block;width:22px;height:4px;border-radius:2px;background:var(--line,#E4DFD4);margin-right:4px;vertical-align:middle}.igw .prog i.on{background:var(--ink,#1C2B4A)}'+
   '.igw .tab.hot b{background:#ef476f}.igw .tab[aria-selected=true]{border-color:var(--ink,#1C2B4A);background:var(--ink,#1C2B4A);color:#fff}.igw .tab[aria-selected=true] b{background:#fff;color:var(--ink,#1C2B4A)}'+
   '.igw .lanes{display:flex;gap:10px;flex-wrap:wrap}.igw .ln{flex:1 1 240px;border-radius:10px;padding:12px 14px;background:var(--paper,#FBF9F5)}'+
-  '.igw .ln.a{border-left:5px solid #2ec4b6}.igw .ln.b{border-left:5px solid #B9862B}.igw .who{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted,#5C6478)}'+
+  '.igw .ln.a{border-left:5px solid #8aa9c9}.igw .ln.b{border-left:5px solid var(--gold,#B9862B)}.igw .who{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted,#5C6478)}'+
   '.igw .ln strong{display:block;font-size:17px;margin:4px 0 2px}.igw .warn{margin-top:10px;font-size:13.5px;color:#b3294d;font-weight:600}'+
   '.igw .nav{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px;flex-wrap:wrap}.igw .nav button{font:inherit;font-size:14px;border:1.5px solid var(--ink,#1C2B4A);background:#fff;color:var(--ink,#1C2B4A);border-radius:20px;padding:5px 14px;cursor:pointer}'+
-  '.igw .nav a{font-size:14px}.igw .hd{font-weight:700;margin-bottom:4px}.igw .ask{color:var(--muted,#5C6478);font-size:14.5px;margin-bottom:12px}.igw .badge{display:inline-block;background:#2ec4b6;color:#0e1a30;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:10px;margin-bottom:8px}'+
+  '.igw .nav a{font-size:14px}.igw .hd{font-weight:700;margin-bottom:4px}.igw .ask{color:var(--muted,#5C6478);font-size:14.5px;margin-bottom:12px}.igw .badge{display:inline-block;background:var(--gold,#2ec4b6);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:10px;margin-bottom:8px}'+
   '.igw .next{margin-top:12px;padding:10px 14px;border:1px dashed var(--line,#E4DFD4);border-radius:10px;font-size:14.5px}.igw .next b{color:var(--ink,#1C2B4A)}'+
-  '.igw .help{display:inline-block;margin-top:10px;background:#B9862B;color:#fff!important;font-weight:700;font-size:14.5px;padding:8px 16px;border-radius:20px;text-decoration:none}';
+  '.igw .help{display:inline-block;margin-top:10px;background:var(--gold,#B9862B);color:#fff!important;font-weight:700;font-size:14.5px;padding:8px 16px;border-radius:20px;text-decoration:none}';
   function strip(h){var d=document.createElement('div');d.innerHTML=h.replace(/<br\s*\/?>/gi,' ');return d.textContent;}
   function init(){
     var figs=document.querySelectorAll('figure.igx[data-ig]');if(!figs.length)return;
