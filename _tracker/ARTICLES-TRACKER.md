@@ -21,19 +21,29 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | BPR | Bid Protest | 5 | 0 |
 | SOM | Sales Team & Operations Management | 5 | 1 |
 | CNM | Sales Network / Channel Management | 5 | 0 |
-| PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 1 | 0 |
-| | **Total** | **62** | **1** |
+| PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 11 | 0 |
+| | **Total** | **72** | **1** |
 
-Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-02
+Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-12
 
 
-## New infographic format (all 62 articles: buyer vs supplier, B2B and B2G, interactive stages)
+## New infographic format (all 72 articles: buyer vs supplier, B2B and B2G, interactive stages)
 
 Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an interactive stage view on the site with a "next step" and a paid-call button per stage, a B2B vs B2G box in the text, and client search terms.
 
 | Ref | Article page | LinkedIn image | LinkedIn posted |
 |---|---|---|---|
 | PPE-01 | [a/ppra-agency-questions.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-agency-questions.html) | images/ppe-01.png | not yet |
+| PPE-02 | [EPADS is no longer optional. Everything now leaves a record.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-epads-mandatory) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-03 | [The Procurement Cell: who now owns every tender in a federal agency](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-procurement-cell) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-04 | [The Bid Evaluation Committee: one accredited member changes the room](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-bid-evaluation-committee) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-05 | [Third-party validation: an outside check at three stages, for PKR 500 million to 2 billion](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-third-party-validation) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-06 | [Above PKR 2 billion, two outsiders sit on the committee](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-external-evaluation-2b) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-07 | [The grievance clock under the 2026 Rules: count the days, not the arguments](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-grievance-clock) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-08 | [Pre-shipment inspection: the goods are checked before they leave the factory](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-pre-shipment-inspection) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-09 | [Above PKR 500 million, someone outside now rates your contract performance](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-performance-evaluation) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-10 | [Direct contracting with state-owned entities: allowed, but with limits that bite](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-direct-contracting-soe) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
+| PPE-11 | [2004 or 2026 Rules? Check the start date before you argue](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#ppra-transition-2004-2026) | B2B + B2G (Pakistan) | 22 Dec 2026 | | | | | | |
 | PRW-05 | [a/win-themes.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-themes.html) | images/prw-05.png | not yet |
 | SAL-03 | [a/buyer-wont-call-back.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/buyer-wont-call-back.html) | images/sal-03.png | to confirm |
 | SAL-04 | [a/give-them-the-justification.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/give-them-the-justification.html) | images/sal-04.png | not yet |
@@ -95,6 +105,16 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | SOM-03 | [a/targets-people-believe.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/targets-people-believe.html) | images/som-03.png | not yet |
 | SOM-04 | [a/bid-desk.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/bid-desk.html) | images/som-04.png | yes |
 | SOM-05 | [a/one-page-sales-report.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/one-page-sales-report.html) | images/som-05.png | not yet |
+| PPE-02 | [a/ppra-epads-mandatory.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-epads-mandatory.html) | images/ppe-02.png | not yet |
+| PPE-03 | [a/ppra-procurement-cell.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-procurement-cell.html) | images/ppe-03.png | not yet |
+| PPE-04 | [a/ppra-bid-evaluation-committee.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-bid-evaluation-committee.html) | images/ppe-04.png | not yet |
+| PPE-05 | [a/ppra-third-party-validation.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-third-party-validation.html) | images/ppe-05.png | not yet |
+| PPE-06 | [a/ppra-external-evaluation-2b.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-external-evaluation-2b.html) | images/ppe-06.png | not yet |
+| PPE-07 | [a/ppra-grievance-clock.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-grievance-clock.html) | images/ppe-07.png | not yet |
+| PPE-08 | [a/ppra-pre-shipment-inspection.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-pre-shipment-inspection.html) | images/ppe-08.png | not yet |
+| PPE-09 | [a/ppra-performance-evaluation.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-performance-evaluation.html) | images/ppe-09.png | not yet |
+| PPE-10 | [a/ppra-direct-contracting-soe.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-direct-contracting-soe.html) | images/ppe-10.png | not yet |
+| PPE-11 | [a/ppra-transition-2004-2026.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-transition-2004-2026.html) | images/ppe-11.png | not yet |
 
 ## SAL — Sales
 
