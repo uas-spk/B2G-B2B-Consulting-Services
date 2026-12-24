@@ -81,7 +81,6 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | TPR-03 | [a/equivalence-question.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/equivalence-question.html) | images/tpr-03.png | not yet |
 | TPR-04 | [a/quote-received-five-checks.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/quote-received-five-checks.html) | images/tpr-04.png | not yet |
 | TPR-05 | [a/software-procurement-government.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/software-procurement-government.html) | images/tpr-05.png | not yet |
-| TPR-06 | [a/dibbs-nato-stock-numbers.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/dibbs-nato-stock-numbers.html) | images/tpr-06.png | not yet |
 | TEV-01 | [a/compliant-is-not-winning.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/compliant-is-not-winning.html) | images/tev-01.png | not yet |
 | TEV-02 | [a/ppra-specifications-technical-evaluation.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-specifications-technical-evaluation.html) | images/tev-02.png | not yet |
 | TEV-03 | [a/compliance-matrix.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/compliance-matrix.html) | images/tev-03.png | not yet |
@@ -170,7 +169,6 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | TPR-03 | [The equivalence question: ask what defines an equal](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#equivalence-question) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TPR-04 | [The quote is received: five checks before you look at the price](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#quote-received-five-checks) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TPR-05 | [Buying software for government: SaaS, simulation and design tools](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#software-procurement-government) | B2B + B2G | 09 Dec 2026 | | | | | | |
-| TPR-06 | [DLA DIBBS and NATO stock numbers: what a supplier must match](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#dibbs-nato-stock-numbers) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TPR-07 | [Delivered is not accepted](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#delivered-not-accepted) | B2B + B2G | 22 Dec 2026 | | | | | | |
 
 ## TEV — Technical Evaluation
