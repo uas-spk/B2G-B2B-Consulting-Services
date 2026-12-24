@@ -10,24 +10,24 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 
 | Code | Category | Articles | Posted on LinkedIn |
 |---|---|---:|---:|
-| SAL | Sales | 6 | 0 |
-| PRS | PreSales | 7 | 0 |
-| PRC | Procurement | 7 | 0 |
+| SAL | Sales | 7 | 0 |
+| PRS | PreSales | 8 | 0 |
+| PRC | Procurement | 8 | 0 |
 | TPR | Technical Procurement | 7 | 0 |
-| TEV | Technical Evaluation | 5 | 0 |
-| TCM | Technical Comparison | 5 | 0 |
-| PRW | Proposal Writing | 4 | 0 |
+| TEV | Technical Evaluation | 6 | 0 |
+| TCM | Technical Comparison | 6 | 0 |
+| PRW | Proposal Writing | 5 | 0 |
 | GRW | Grant Writing | 5 | 0 |
-| BPR | Bid Protest | 5 | 0 |
+| BPR | Bid Protest | 6 | 0 |
 | SOM | Sales Team & Operations Management | 5 | 1 |
 | CNM | Sales Network / Channel Management | 5 | 0 |
 | PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 16 | 0 |
-| | **Total** | **77** | **1** |
+| | **Total** | **84** | **1** |
 
-Next numbers: SAL-07, PRS-08, PRC-08, TPR-08, TEV-06, TCM-06, PRW-06, GRW-06, BPR-06, SOM-06, CNM-06, PPE-17
+Next numbers: SAL-08, PRS-09, PRC-09, TPR-09, TEV-07, TCM-07, PRW-07, GRW-06, BPR-07, SOM-06, CNM-06, PPE-17
 
 
-## New infographic format (all 77 articles: buyer vs supplier, B2B and B2G, interactive stages)
+## New infographic format (all 84 articles: buyer vs supplier, B2B and B2G, interactive stages)
 
 Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an interactive stage view on the site with a "next step" and a paid-call button per stage, a B2B vs B2G box in the text, and client search terms.
 
@@ -57,6 +57,14 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PRC-06 | [a/change-orders.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/change-orders.html) | images/prc-06.png | not yet |
 | PRC-07 | [a/cancellation-after-change-orders.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/cancellation-after-change-orders.html) | images/prc-07.png | not yet |
 | TPR-07 | [a/delivered-not-accepted.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/delivered-not-accepted.html) | images/tpr-07.png | not yet |
+| PRS-08 | [a/win-probability.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-probability.html) | images/prs-08.png | not yet |
+| TPR-08 | [a/pre-bid-meeting.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/pre-bid-meeting.html) | images/tpr-08.png | not yet |
+| SAL-07 | [a/renewals-first-year.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/renewals-first-year.html) | images/sal-07.png | not yet |
+| TEV-06 | [a/mandatory-or-rated.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/mandatory-or-rated.html) | images/tev-06.png | not yet |
+| PRW-06 | [a/price-narrative.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/price-narrative.html) | images/prw-06.png | not yet |
+| PRC-08 | [a/purchase-order-terms.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/purchase-order-terms.html) | images/prc-08.png | not yet |
+| BPR-06 | [a/cancelled-tender.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/cancelled-tender.html) | images/bpr-06.png | not yet |
+| TCM-06 | [a/test-report-vs-certificate.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/test-report-vs-certificate.html) | images/tcm-06.png | not yet |
 | CNM-01 | [a/signing-a-distributor.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/signing-a-distributor.html) | images/cnm-01.png | to confirm |
 | CNM-02 | [a/exclusive-territory.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/exclusive-territory.html) | images/cnm-02.png | not yet |
 | CNM-03 | [a/partner-first-90-days.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/partner-first-90-days.html) | images/cnm-03.png | not yet |
@@ -135,6 +143,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | SAL-04 | [Your buyer has to defend the purchase. Give them the words.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#give-them-the-justification) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SAL-05 | [The account you won last year is the one a competitor is chasing now](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#last-years-win) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SAL-06 | [The engineer said yes. Procurement had not started.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#budgetary-quote) | B2B + B2G | 22 Dec 2026 | | | | | | |
+| SAL-07 | [Renewals: the second sale is decided in the first year](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#renewals-first-year) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## PRS — PreSales
 
@@ -147,6 +156,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PRS-05 | [Manufacturer pre-sales: technical submittals that pass evaluation](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#oem-technical-submittals) | B2B + B2G | 04 Dec 2026 | | | | | | |
 | PRS-06 | [Manufacturer pre-sales: pricing and deal protection on tenders](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#oem-deal-protection) | B2B + B2G | 04 Dec 2026 | | | | | | |
 | PRS-07 | [A published tender is still a lead](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#published-tender-still-a-lead) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| PRS-08 | [Win probability: score a tender before you commit a team](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#win-probability) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## PRC — Procurement
 
@@ -159,6 +169,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PRC-05 | [Three quotes are not competition](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#three-quotes) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | PRC-06 | [The lowest bid is not the lowest price until the last change order](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#change-orders) | B2B + B2G | 22 Dec 2026 | | | | | | |
 | PRC-07 | [Change orders, then cancellation: the money decides who was right](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#cancellation-after-change-orders) | B2B + B2G | 22 Dec 2026 | | | | | | |
+| PRC-08 | [The purchase order is not the whole contract: terms to check before you accept](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#purchase-order-terms) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## TPR — Technical Procurement
 
@@ -170,6 +181,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | TPR-04 | [The quote is received: five checks before you look at the price](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#quote-received-five-checks) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TPR-05 | [Buying software for government: SaaS, simulation and design tools](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#software-procurement-government) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TPR-07 | [Delivered is not accepted](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#delivered-not-accepted) | B2B + B2G | 22 Dec 2026 | | | | | | |
+| TPR-08 | [The pre-bid meeting: what to ask, and what to get in writing](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#pre-bid-meeting) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## TEV — Technical Evaluation
 
@@ -180,6 +192,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | TEV-03 | [Meets, gap or to confirm: a compliance matrix that survives evaluation](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#compliance-matrix) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TEV-04 | [Best value is not the lowest price: lowest evaluated cost](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#lowest-evaluated-cost) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TEV-05 | [Whole-life cost: the numbers that never appear on the quote](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#whole-life-cost) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| TEV-06 | [Mandatory or rated? Read the criteria before you write a word](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#mandatory-or-rated) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## TCM — Technical Comparison
 
@@ -190,6 +203,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | TCM-03 | [Offering an equivalent product: prove it first, then win on value](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#equivalent-on-value) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | TCM-04 | [A comparison table that hides the answer](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#comparison-table) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | TCM-05 | [When two datasheets disagree, which one do you believe?](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#datasheets-disagree) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| TCM-06 | [Test report or certificate: what a buyer can actually accept](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#test-report-vs-certificate) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## PRW — Proposal Writing
 
@@ -199,6 +213,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PRW-02 | [Write to the scoresheet, not the brochure](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#write-to-the-scoresheet) | B2B + B2G | 03 Dec 2026 | | | | | | |
 | PRW-03 | [How to write a clarification question the buyer has to answer](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#clarification-question) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | PRW-05 | [Win themes: say it once, where it scores](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#win-themes) | B2B + B2G | 17 Dec 2026 | | | | | | |
+| PRW-06 | [The price narrative: explain your number before the evaluator questions it](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#price-narrative) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## GRW — Grant Writing
 
@@ -219,6 +234,7 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | BPR-03 | [When is a bid protest worth filing? Four grounds that hold up](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#when-to-protest) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | BPR-04 | [Build the protest file before you need it](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#protest-file) | B2B + B2G | 09 Dec 2026 | | | | | | |
 | BPR-05 | [From the other side of the table: what a grievance committee looks for](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#grievance-committee-view) | B2B + B2G | 09 Dec 2026 | | | | | | |
+| BPR-06 | [The tender was cancelled after you bid: what you can still do](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#cancelled-tender) | B2B + B2G | 24 Dec 2026 | | | | | | |
 
 ## SOM — Sales Team & Operations Management
 
