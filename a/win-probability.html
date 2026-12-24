@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Win probability: score a tender before you commit a team | Umer Siddiqui</title>
+<meta name="description" content="Score a tender on five factors before you write a page. A low score is a decision, not a failure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1C2B4A;--gold:#B9862B;--paper:#FBF9F5;--line:#E4DFD4;--muted:#5C6478;--maxw:860px}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:"Inter","Segoe UI",system-ui,sans-serif;font-size:16.5px;line-height:1.8}
+  h1,h2{font-family:"Source Serif 4",Georgia,serif;color:var(--ink);margin:0}
+  a{color:var(--gold);text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  header{position:sticky;top:0;background:rgba(251,249,245,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
+  .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:19px}
+  .brand b{color:var(--gold)}
+  nav a{color:var(--ink);font-size:14.5px;font-weight:600;margin-left:18px}
+  nav a:hover{color:var(--gold)}
+  .hero{padding:56px 0 8px;text-align:center}
+  .hero h1{font-size:clamp(30px,5vw,44px)}
+  .hero p{color:var(--muted);font-size:15.5px;max-width:560px;margin:10px auto 0}
+  article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);padding:30px 34px;margin:34px 0}
+  article h2{font-size:26px;line-height:1.25}
+  .meta{font-size:13px;color:var(--muted);margin:6px 0 16px}
+  article p{margin:0 0 14px}
+  article ul{margin:0 0 14px;padding-left:22px}
+  article li{margin:4px 0}
+  .takeaway{background:var(--paper);border-left:4px solid var(--gold);padding:12px 16px;font-size:15px;margin:16px 0 0}
+  .share{display:flex;align-items:center;gap:9px;margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+  .shlbl{font-size:13.5px;color:var(--muted);margin-right:2px}
+  .sh{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;border:1.5px solid var(--gold);border-radius:50%;color:var(--gold);transition:.15s}
+  .sh:hover,.sh.copied{background:var(--gold);color:#fff}
+  .sh svg{width:16px;height:16px}
+  .engage{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);padding:26px 30px;margin:34px 0}
+  .engage h2{font-size:22px;margin-bottom:6px}
+  .engage p{font-size:15px;color:var(--muted);margin:0 0 14px}
+  .sub{display:flex;gap:10px;flex-wrap:wrap}
+  .sub input{font-family:inherit;font-size:15px;padding:12px 15px;border:1px solid var(--ink);border-radius:8px;min-width:250px}
+  .sub button{font-family:inherit;font-weight:700;font-size:15px;padding:12px 24px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+  .sub button:hover{background:var(--gold);border-color:var(--gold)}
+  @media (max-width:700px){.sub input{width:100%;min-width:0}.sub,.sub button{width:100%}}
+  .joind{background:var(--paper);border-left:4px solid var(--gold);padding:12px 16px;font-size:14.5px;margin:18px 0 0}
+  .toc{border:1.5px solid var(--line);padding:18px 22px;margin:26px 0 0}
+  .toc h2{font-size:17px;margin-bottom:8px}
+  .toc ol{margin:0;padding-left:20px}
+  .toc li{font-size:14.5px;margin:5px 0}
+  .rt{font-size:12.5px;color:var(--muted)}
+  .cfallback{font-size:13px;color:var(--muted);margin:14px 0 6px}
+  .disc{margin:18px 0 0}
+  .cmt{border-top:1px solid var(--line);padding:14px 0 4px}
+  .cmt .hd{font-size:13.5px;font-weight:700}
+  .cmt .hd span{font-weight:400;color:var(--muted)}
+  .cmt p{font-size:14.5px;margin:6px 0 0}
+  .rply{margin:10px 0 0 22px;padding:10px 14px;background:var(--paper);border-left:3px solid var(--gold)}
+  .rply .hd{font-size:13px}
+  .rply p{font-size:14px}
+  .cform{margin:6px 0 0}
+  .crow{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+  .crow input{flex:1;min-width:210px;font-family:inherit;font-size:15px;padding:11px 14px;border:1px solid var(--ink);border-radius:8px}
+  .cform textarea{width:100%;min-height:110px;resize:vertical;font-family:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--ink);border-radius:8px}
+  .cbtn{margin-top:10px;font-family:inherit;font-weight:700;font-size:15px;padding:12px 26px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+  .cbtn:hover{background:var(--gold);border-color:var(--gold)}
+  .cnote{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+  .figwrap{margin:26px auto 0;max-width:960px}
+  .figwrap svg{width:100%;height:auto;display:block}
+  .figcap{text-align:center;font-size:13px;color:var(--muted);margin:8px 0 0}
+  .gicon{width:58px;height:58px;margin-bottom:10px}
+  .gicon svg{width:100%;height:100%;display:block}
+  .punch{background:var(--ink);color:#fff;padding:54px 0}
+  .punch .wrap{max-width:900px}
+  .punch .kick{font-family:"Inter",sans-serif;font-size:12.5px;letter-spacing:.22em;color:var(--gold);margin:0 0 14px}
+  .punch h2{font-family:"Source Serif 4",Georgia,serif;color:#fff;font-size:clamp(30px,5.2vw,52px);line-height:1.1;margin:0 0 6px}
+  .punch h2 .sp{color:var(--gold)}
+  .punch .sub{color:#C9CFDD;font-size:16px;margin:14px 0 26px;max-width:700px}
+  .punch .line{border-left:4px solid var(--gold);padding:4px 0 4px 18px;margin:0 0 26px}
+  .punch .line p{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(19px,2.6vw,25px);line-height:1.35;color:#fff;margin:0}
+  .punch .prf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin:0 0 26px}
+  .punch .prf div{border:1px solid #2B3A5C;padding:16px 18px}
+  .punch .prf b{display:block;font-family:"Source Serif 4",Georgia,serif;color:var(--gold);font-size:20px;margin-bottom:4px}
+  .punch .prf span{font-size:13.5px;color:#C9CFDD}
+  .punch .btn{background:var(--gold);border-color:var(--gold)}
+  .punch .btn:hover{background:#fff;color:var(--ink);border-color:#fff}
+  .punch .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .punch .btn.ghost:hover{background:#fff;color:var(--ink)}
+  .rfq{border:1px solid var(--line);background:#fff;padding:22px 26px;margin:26px auto 0;max-width:900px}
+  .rfq h3{font-size:19px;margin-bottom:6px}
+  .rfq p{font-size:14.5px;color:var(--muted);margin:0 0 14px}
+  .rfq form{display:flex;gap:10px;flex-wrap:wrap}
+  .rfq input{flex:1;min-width:220px;font-family:inherit;font-size:15px;padding:11px 14px;border:1px solid var(--ink);border-radius:8px}
+  .rfq button{font-family:inherit;font-weight:700;font-size:15px;padding:11px 24px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+  .rfq button:hover{background:var(--gold);border-color:var(--gold)}
+  @media (max-width:760px){.punch .prf{grid-template-columns:1fr}}
+  .pstrip{background:var(--ink);color:#fff;padding:20px 0}
+  .pstrip .k{font-size:11.5px;letter-spacing:.2em;color:var(--gold);margin:0 0 8px}
+  .pstrip .k span{color:#fff}
+  .pstrip .t{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(17px,2.4vw,23px);line-height:1.35;margin:0 0 6px;max-width:940px}
+  .pstrip .t b{color:var(--gold)}
+  .pstrip .s{font-size:13px;color:#C9CFDD;margin:0;max-width:940px}
+  .pstrip .s a{color:#fff;border-bottom:1px solid var(--gold)}
+  .pstrip .s b{color:var(--gold)}
+  .pl{border-left:4px solid var(--gold);padding:6px 0 6px 16px;margin:0 auto 22px;max-width:820px}
+  .pl p{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(17px,2.3vw,23px);line-height:1.35;color:var(--ink);margin:0}
+  .pl p b{color:var(--gold)}
+  .sec-h .pl{text-align:left}
+  footer{border-top:1px solid var(--line);padding:20px 0 28px;text-align:center;color:var(--muted);font-size:13px;margin-top:50px}
+.meta .ref{font-weight:600;letter-spacing:.04em}
+</style>
+<meta name="keywords" content="bid no bid decision, win probability, capture management, tender go no go, proposal budget, RFP qualification, government tender strategy, bid consultant, capture consultant, B2G sales strategy">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-probability.html">
+<meta property="og:site_name" content="B2G·B2B Consulting">
+<meta property="og:title" content="Win probability: score a tender before you commit a team">
+<meta property="og:description" content="Score a tender on five factors before you write a page. A low score is a decision, not a failure.">
+<meta property="og:url" content="https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-probability.html">
+<meta name="twitter:card" content="summary_large_image">
+
+
+<style id="readable">article{max-width:720px;margin-left:auto;margin-right:auto;padding:28px 0 36px}article h2{line-height:1.3;margin-bottom:10px}article p,article li{font-size:18px;line-height:1.8;margin:0 0 18px}article ul{margin:4px 0 20px 22px;padding:0}article ul li{margin-bottom:8px}article .takeaway{margin:22px 0;padding:14px 18px;line-height:1.7;font-size:17px}article .meta{font-size:14px;margin-bottom:20px}.ig{margin:30px 0 26px;padding:0}.ig figcaption{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:14px}.ig-row{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:30px}.ig-s{position:relative;margin:0;padding:14px 12px 16px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:8px;font-size:15px;line-height:1.45;color:var(--ink);display:flex;flex-direction:column;gap:10px}.ig-n{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:700}.ig-s:not(:last-child)::after{content:'\2192';position:absolute;right:-23px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:20px;font-weight:700}@media(max-width:640px){article{padding:20px 4px 28px}article p,article li{font-size:17px;line-height:1.75}.ig-row{grid-auto-flow:row;gap:26px}.ig-s{flex-direction:row;align-items:center}.ig-s:not(:last-child)::after{content:'\2193';right:auto;left:50%;top:auto;bottom:-25px;transform:translateX(-50%)}}</style>
+<meta property="og:type" content="article"><meta property="og:image" content="https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-probability.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta property="og:image:alt" content="Win probability: score a tender before you commit a team"><meta name="twitter:title" content="Win probability: score a tender before you commit a team"><meta name="twitter:image" content="https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/win-probability.png"><meta name="author" content="Umer Siddiqui"><link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">B2G<b>·</b>B2B Consulting</div>
+    <nav aria-label="Primary" class="mnav"><a href="../index.html">Home</a><details class="dd"><summary>B2B services</summary><div class="ddm"><div class="ddh">B2B services</div><a href="../capture-pursuit.html#b2b"><b>1</b><span>Capture<small>Win the deal before the RFQ</small></span></a><a href="../technical-questions.html#b2b"><b>2</b><span>Questions<small>Clarify the need with buyer and users</small></span></a><a href="../sales-presales.html#b2b"><b>3</b><span>Sales<small>Pipeline, partners and renewals</small></span></a><a href="../technical-evaluation.html#b2b"><b>4</b><span>Evaluation<small>Compare quotes and products</small></span></a><a href="../best-value.html#b2b"><b>5</b><span>Best value<small>Prove value beyond the price</small></span></a><a href="../procurement.html#b2b"><b>6</b><span>Procurement<small>Source, price and contract with OEMs</small></span></a><a href="../bid-protests.html#b2b"><b>7</b><span>Protests<small>Disputes, cancellations and claims</small></span></a><a href="https://uas-spk.github.io/Tech-Verify/" target=_blank rel=noopener><b>8</b><span>Verification<small>Technical product checks</small></span></a><a class="all" href="../all-services.html">All services &rarr;</a></div></details><details class="dd"><summary>B2G services</summary><div class="ddm"><div class="ddh">B2G services</div><a href="../capture-pursuit.html#b2g"><b>1</b><span>Capture<small>Sources Sought, RFIs, award history</small></span></a><a href="../technical-questions.html#b2g"><b>2</b><span>Questions<small>Written clarifications and equivalence</small></span></a><a href="../sales-presales.html#b2g"><b>3</b><span>Sales<small>Selling into government, first tenders</small></span></a><a href="../technical-evaluation.html#b2g"><b>4</b><span>Evaluation<small>Bid evaluation and committees, incl. PPRA</small></span></a><a href="../best-value.html#b2g"><b>5</b><span>Best value<small>Lowest evaluated cost and scoresheets</small></span></a><a href="../procurement.html#b2g"><b>6</b><span>Procurement<small>Tender sourcing, OEM pricing, acceptance</small></span></a><a href="../bid-protests.html#b2g"><b>7</b><span>Protests<small>Debriefs, bid protests and grievances</small></span></a><a href="https://uas-spk.github.io/Tech-Verify/" target=_blank rel=noopener><b>8</b><span>Verification<small>Compliance proof for tenders</small></span></a><a class="all" href="../all-services.html">All services &rarr;</a></div></details><a href="../ppra-services.html">Pakistan Corner</a><a href="../articles.html" aria-current=page>Articles</a><a href="../portfolio.html">Portfolio</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main><p class="back" style="max-width: 720px; margin: 24px auto 0px; font-size: 15px;"><a href="../articles.html">← All articles</a></p><div class="share" aria-label="Share this article">
+        <span class="shlbl">Share</span>
+        <a class="sh sh-li" href="#" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.4 8.2h4.2V24H.4zM8.3 8.2h4v2.2h.1c.56-1 1.9-2.2 3.9-2.2 4.2 0 5 2.7 5 6.3V24h-4.2v-6.9c0-1.6 0-3.7-2.3-3.7s-2.6 1.8-2.6 3.6V24H8.3z"></path></svg></a>
+        <a class="sh sh-x" href="#" target="_blank" rel="noopener" aria-label="Share on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.4 8.5L23.3 22h-6.8l-5.3-6.9L5.1 22H2l7.9-9.1L1 2h7l4.8 6.3zM17.7 20h1.7L7.4 3.9H5.6z"></path></svg></a>
+        <a class="sh sh-wa" href="#" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-1-.3-2.6-1-4.1-2.5-1.4-1.4-2.1-2.9-2.4-3.9-.2-.7-.2-1.3 0-1.8.2-.5.8-1.4 1.4-1.5.3 0 .6 0 .8.4l.9 1.6c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.4 0 .7.3.5.8 1.2 1.5 1.8.7.6 1.3.9 1.8 1.1.3.1.5 0 .7-.1l.7-.6c.2-.1.4-.2.6-.1l1.6.8c.3.2.4.5.4.8-.1.2-.2.5-.3.9z"></path></svg></a>
+        <a class="sh sh-em" href="#" aria-label="Share by email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="4.5" width="19" height="15" rx="2"></rect><path d="M3 6l9 6 9-6"></path></svg></a>
+        <a class="sh sh-cp" href="#" aria-label="Copy link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M15 5H5a2 2 0 0 0-2 2v10"></path></svg></a>
+      </div><article id="win-probability">
+<h2>Win probability: score a tender before you commit a team</h2>
+<p class="meta">24 December 2026 &middot; Umer Siddiqui &middot; <a href="../capture-pursuit.html">Capture</a></p>
+<p>A tender lands on Monday. By Wednesday four people are writing.</p>
+<p>Nobody asked whether it could be won.</p>
+<p>Win probability is a short score, done before any writing starts. Five factors decide most of it: do you know the buyer, does your product meet every mandatory requirement, can you match the price range of past awards, do you have references of the same size, and is there time to do it properly.</p>
+<p><b>For the buyer:</b> a tender that attracts only weak bids is a sign the requirement or the timeline scared good suppliers away. Publish the award history, give enough time to respond, and fewer serious bidders will walk away.</p>
+<p><b>For the supplier:</b> score each factor from 0 to 2 and write the reason next to it. Under 6 out of 10, the honest answer is usually no bid, or a teaming partner who fills the gap.</p>
+<p>There is one factor that most teams score too high, and it decides more tenders than price&hellip;</p>
+<p>Here it is: <b>knowing the buyer.</b> A meeting at a trade show is not knowing the buyer. Knowing the buyer means you understand the problem behind the requirement before the tender was written.</p>
+<div class="b2x" style="display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 16px"><div style="flex:1 1 260px;background:var(--paper,#FBF9F5);border:1px solid var(--line,#E4DFD4);border-radius:8px;padding:12px 16px;border-top:4px solid #2ec4b6"><b>B2B · private buyer</b><ul style="margin:6px 0 0;padding-left:20px"><li>A private buyer can shortlist you without a tender.</li><li>Score the relationship as hard as the product.</li></ul></div><div style="flex:1 1 260px;background:var(--paper,#FBF9F5);border:1px solid var(--line,#E4DFD4);border-radius:8px;padding:12px 16px;border-top:4px solid #B9862B"><b>B2G · government buyer</b><ul style="margin:6px 0 0;padding-left:20px"><li>Award history is public: use it to score price and incumbent strength.</li><li>A missed mandatory requirement scores zero, whatever the price.</li></ul></div></div>
+<figure class="ig-img igx" data-ig="{&quot;ref&quot;: &quot;PRS-08&quot;, &quot;h1&quot;: &quot;Score it&lt;br&gt;&lt;em&gt;before you write it.&lt;/em&gt;&quot;, &quot;la&quot;: [&quot;bank&quot;, &quot;Buyer&quot;, &quot;owner / procuring agency&quot;], &quot;lb&quot;: [&quot;brief&quot;, &quot;Supplier&quot;, &quot;vendor / contractor&quot;], &quot;st&quot;: [[&quot;Notice&quot;, 0, &quot;Publishes award history&quot;, &quot;So bidders can price it&quot;, &quot;Reads the history&quot;, &quot;Price range and incumbent&quot;], [&quot;Requirement&quot;, 0, &quot;Writes clear mandatories&quot;, &quot;Pass or fail, stated once&quot;, &quot;Checks every mandatory&quot;, &quot;One miss scores zero&quot;], [&quot;Score&quot;, 1, &quot;Gives time to respond&quot;, &quot;Serious bidders stay&quot;, &quot;Scores five factors&quot;, &quot;0 to 2, reason written&quot;], [&quot;Decision&quot;, 0, &quot;Gets fewer, stronger bids&quot;, &quot;Less evaluation effort&quot;, &quot;Bids, teams or walks&quot;, &quot;Under 6 of 10: no bid&quot;]]}" style="margin:18px 0"><img src="../images/prs-08.png" alt="Score the tender before you write a page." width="1080" height="1350" loading="lazy" style="width:100%;max-width:540px;height:auto;display:block;border-radius:10px"></figure>
+<div class="takeaway"><b>Takeaway:</b> score the tender on five factors before anyone writes a page. A clear no-bid saves the budget for the tender you can win.</div>
+<p style="margin-top:14px"><b>Need a bid/no-bid score on a live tender?</b> For advice on your specific case, book a paid consultation call: email <a href="mailto:umersidiqii@gmail.com?subject=Win%20probability%3A%20score%20a%20tender%20before%20you%20commit%20a%20team">umersidiqii@gmail.com</a>.</p>
+<p style="font-size:14px;color:var(--muted)"><b>Read next:</b> <a href="bid-no-bid-discipline.html">Bid/No-Bid: the ten-minute discipline</a> &middot; <a href="award-history.html">Read the award history first</a></p>
+<p class="tags" style="font-size:13px;color:var(--muted);margin:10px 0 0"><b>Search terms:</b> bid no bid decision, win probability, capture management, tender go no go, proposal budget, RFP qualification, government tender strategy, bid consultant, capture consultant, B2G sales strategy</p>
+<p class="tags" style="font-size:13px;color:var(--muted);margin:10px 0 0">#CaptureManagement #BidNoBid #WinProbability #Tenders #RFP #GovernmentContracting #PublicProcurement #BidManagement #ProposalManagement #B2G #B2B</p>
+<p style="font-size:13px;color:var(--muted);margin:10px 0 0">Article reference: PRS-08</p>
+<div class="joind">
+<b>Join the discussion.</b> How does your team decide which tenders to drop? Add it below.
+</div>
+<div class="disc">
+<!-- PUBLISHED-COMMENTS-GO-HERE -->
+</div>
+<div class="share" aria-label="Share this article">
+        <span class="shlbl">Share</span>
+        <a class="sh sh-li" href="#" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.4 8.2h4.2V24H.4zM8.3 8.2h4v2.2h.1c.56-1 1.9-2.2 3.9-2.2 4.2 0 5 2.7 5 6.3V24h-4.2v-6.9c0-1.6 0-3.7-2.3-3.7s-2.6 1.8-2.6 3.6V24H8.3z"></path></svg></a>
+        <a class="sh sh-x" href="#" target="_blank" rel="noopener" aria-label="Share on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.4 8.5L23.3 22h-6.8l-5.3-6.9L5.1 22H2l7.9-9.1L1 2h7l4.8 6.3zM17.7 20h1.7L7.4 3.9H5.6z"></path></svg></a>
+        <a class="sh sh-wa" href="#" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-1-.3-2.6-1-4.1-2.5-1.4-1.4-2.1-2.9-2.4-3.9-.2-.7-.2-1.3 0-1.8.2-.5.8-1.4 1.4-1.5.3 0 .6 0 .8.4l.9 1.6c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.4 0 .7.3.5.8 1.2 1.5 1.8.7.6 1.3.9 1.8 1.1.3.1.5 0 .7-.1l.7-.6c.2-.1.4-.2.6-.1l1.6.8c.3.2.4.5.4.8-.1.2-.2.5-.3.9z"></path></svg></a>
+        <a class="sh sh-em" href="#" aria-label="Share by email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="4.5" width="19" height="15" rx="2"></rect><path d="M3 6l9 6 9-6"></path></svg></a>
+        <a class="sh sh-cp" href="#" aria-label="Copy link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M15 5H5a2 2 0 0 0-2 2v10"></path></svg></a>
+      </div>
+</article></main>
+
+<footer>
+  <div class="wrap">© 2026 B2G·B2B Consulting — Umer Siddiqui, Independent Consultant. All rights reserved. <a href="../index.html">b2gb2bconsulting</a> · End-to-End RFP Match™, Vendor Capture™, Proposal Ninja™ and Win-Loss Analyst™ are service marks of B2G·B2B Consulting.</div>
+</footer>
+<script>
+/* ---- Share buttons: fills every .share row on the page ---- */
+(function(){
+  document.querySelectorAll('.share').forEach(function(box){
+    var art = box.closest('article');
+    var id  = art ? art.id : '';
+    var url = location.origin + location.pathname + (id ? '#'+id : '');
+    var ttl = box.dataset.title || (art && art.querySelector('h2') ? art.querySelector('h2').textContent : document.title);
+    var U = encodeURIComponent(url), T = encodeURIComponent(ttl);
+    box.querySelector('.sh-li').href = 'https://www.linkedin.com/sharing/share-offsite/?url='+U;
+    box.querySelector('.sh-x').href  = 'https://twitter.com/intent/tweet?url='+U+'&text='+T;
+    box.querySelector('.sh-wa').href = 'https://wa.me/?text='+T+'%20'+U;
+    box.querySelector('.sh-em').href = 'mailto:?subject='+T+'&body='+U;
+    box.querySelector('.sh-cp').addEventListener('click',function(e){
+      e.preventDefault();
+      navigator.clipboard.writeText(url).then(function(){
+        var s=e.target.closest('.sh-cp'); var o=s.getAttribute('aria-label');
+        s.classList.add('copied'); s.setAttribute('aria-label','Link copied');
+        setTimeout(function(){s.classList.remove('copied');s.setAttribute('aria-label',o)},1600);
+      });
+    });
+  });
+})();
+</script>
+
+
+<!-- ============ ANALYTICS (Google Analytics 4) — one-time setup ============
+     1. analytics.google.com -> Admin -> Create property -> Web -> your site URL
+     2. Copy the Measurement ID (looks like G-XXXXXXXXXX)
+     3. Replace BOTH occurrences of G-XXXXXXXXXX below
+     Gives you: readers per article, country/city, referrer (LinkedIn, Google,
+     direct), device, time on page. It cannot identify individuals by name.
+======================================================================== -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+
+<script>
+/* ---- Comment form: emails the comment for moderation (no backend needed) ---- */
+(function(){
+  var b=document.getElementById('csend'); if(!b) return;
+  b.addEventListener('click',function(){
+    var n=(document.getElementById('cname').value||'').trim();
+    var e=(document.getElementById('cmail').value||'').trim();
+    var c=(document.getElementById('cbody').value||'').trim();
+    if(!c){document.getElementById('cbody').focus();return}
+    var art=document.querySelector('article h2');
+    location.href='mailto:umersidiqii@gmail.com?subject='+encodeURIComponent('Article comment \u2014 '+(art?art.textContent.slice(0,60):'website'))
+      +'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e+'\nPage: '+location.href+'\n\nComment:\n'+c);
+  });
+})();
+</script>
+
+
+
+<script src="../ig.js" defer></script>
+<script src="../nav.js" defer></script>
+</body></html>
