@@ -10,9 +10,9 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 
 | Code | Category | Articles | Posted on LinkedIn |
 |---|---|---:|---:|
-| SAL | Sales | 7 | 0 |
+| SAL | Sales | 27 | 0 |
 | PRS | PreSales | 8 | 0 |
-| PRC | Procurement | 8 | 0 |
+| PRC | Procurement | 18 | 0 |
 | TPR | Technical Procurement | 7 | 0 |
 | TEV | Technical Evaluation | 6 | 0 |
 | TCM | Technical Comparison | 6 | 0 |
@@ -22,9 +22,9 @@ This folder starts with `_`, so it is not shown on the website. The repository i
 | SOM | Sales Team & Operations Management | 5 | 1 |
 | CNM | Sales Network / Channel Management | 5 | 0 |
 | PPE | PPRA Technical & Financial Evaluation (Bid Evaluator) | 16 | 0 |
-| | **Total** | **84** | **1** |
+| | **Total** | **114** | **1** |
 
-Next numbers: SAL-08, PRS-09, PRC-09, TPR-09, TEV-07, TCM-07, PRW-07, GRW-06, BPR-07, SOM-06, CNM-06, PPE-17
+Next numbers: SAL-28, PRS-09, PRC-19, TPR-09, TEV-07, TCM-07, PRW-07, GRW-06, BPR-07, SOM-06, CNM-06, PPE-17
 
 
 ## New infographic format (all 84 articles: buyer vs supplier, B2B and B2G, interactive stages)
@@ -132,6 +132,36 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PPE-14 | [a/ppra-single-responsive-bid.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-single-responsive-bid.html) | images/ppe-14.png | not yet |
 | PPE-15 | [a/ppra-eligibility-conditions.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-eligibility-conditions.html) | images/ppe-15.png | not yet |
 | PPE-16 | [a/ppra-standard-bidding-documents.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/ppra-standard-bidding-documents.html) | images/ppe-16.png | not yet |
+| SAL-08 | [a/multi-threading.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/multi-threading.html) | images/sal-08.png | not yet |
+| SAL-09 | [a/mutual-close-plan.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/mutual-close-plan.html) | images/sal-09.png | not yet |
+| SAL-10 | [a/concession-ladder.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/concession-ladder.html) | images/sal-10.png | not yet |
+| SAL-11 | [a/price-increase-renewal.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/price-increase-renewal.html) | images/sal-11.png | not yet |
+| SAL-12 | [a/sell-total-cost.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/sell-total-cost.html) | images/sal-12.png | not yet |
+| SAL-13 | [a/selling-to-procurement.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/selling-to-procurement.html) | images/sal-13.png | not yet |
+| SAL-14 | [a/sole-source-justification.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/sole-source-justification.html) | images/sal-14.png | not yet |
+| SAL-15 | [a/land-and-expand.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/land-and-expand.html) | images/sal-15.png | not yet |
+| SAL-16 | [a/paid-pilot-conversion.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/paid-pilot-conversion.html) | images/sal-16.png | not yet |
+| SAL-17 | [a/teaming-prime-sub.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/teaming-prime-sub.html) | images/sal-17.png | not yet |
+| SAL-18 | [a/price-to-win.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/price-to-win.html) | images/sal-18.png | not yet |
+| SAL-19 | [a/evidence-qualification.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/evidence-qualification.html) | images/sal-19.png | not yet |
+| SAL-20 | [a/losing-to-no-decision.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/losing-to-no-decision.html) | images/sal-20.png | not yet |
+| SAL-21 | [a/payment-terms-cash.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/payment-terms-cash.html) | images/sal-21.png | not yet |
+| SAL-22 | [a/framework-call-offs.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/framework-call-offs.html) | images/sal-22.png | not yet |
+| SAL-23 | [a/displacing-incumbent.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/displacing-incumbent.html) | images/sal-23.png | not yet |
+| SAL-24 | [a/technical-to-approver.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/technical-to-approver.html) | images/sal-24.png | not yet |
+| SAL-25 | [a/references-evidence.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/references-evidence.html) | images/sal-25.png | not yet |
+| SAL-26 | [a/cross-border-sales.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/cross-border-sales.html) | images/sal-26.png | not yet |
+| SAL-27 | [a/account-power-map.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/account-power-map.html) | images/sal-27.png | not yet |
+| PRC-09 | [a/spend-analysis.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/spend-analysis.html) | images/prc-09.png | not yet |
+| PRC-10 | [a/single-point-supplier.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/single-point-supplier.html) | images/prc-10.png | not yet |
+| PRC-11 | [a/category-management.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/category-management.html) | images/prc-11.png | not yet |
+| PRC-12 | [a/should-cost.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/should-cost.html) | images/prc-12.png | not yet |
+| PRC-13 | [a/buyer-framework-design.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/buyer-framework-design.html) | images/prc-13.png | not yet |
+| PRC-14 | [a/kpis-with-remedies.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/kpis-with-remedies.html) | images/prc-14.png | not yet |
+| PRC-15 | [a/evaluation-conflict-of-interest.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/evaluation-conflict-of-interest.html) | images/prc-15.png | not yet |
+| PRC-16 | [a/market-research-before-spec.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/market-research-before-spec.html) | images/prc-16.png | not yet |
+| PRC-17 | [a/price-adjustment-clauses.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/price-adjustment-clauses.html) | images/prc-17.png | not yet |
+| PRC-18 | [a/supplier-exit-plan.html](https://uas-spk.github.io/B2G-B2B-Consulting-Services/a/supplier-exit-plan.html) | images/prc-18.png | not yet |
 
 ## SAL — Sales
 
@@ -144,6 +174,26 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | SAL-05 | [The account you won last year is the one a competitor is chasing now](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#last-years-win) | B2B + B2G | 17 Dec 2026 | | | | | | |
 | SAL-06 | [The engineer said yes. Procurement had not started.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#budgetary-quote) | B2B + B2G | 22 Dec 2026 | | | | | | |
 | SAL-07 | [Renewals: the second sale is decided in the first year](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#renewals-first-year) | B2B + B2G | 24 Dec 2026 | | | | | | |
+| SAL-08 | [One contact is one point of failure](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#multi-threading) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-09 | [A close date nobody agreed with the buyer is a guess](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#mutual-close-plan) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-10 | [Never give a concession. Trade it.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#concession-ladder) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-11 | [Raising your price at renewal without losing the account](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#price-increase-renewal) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-12 | [You are not more expensive. You are priced on a different number.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#sell-total-cost) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-13 | [Procurement is not blocking your deal. It is running a process you ignored.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#selling-to-procurement) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-14 | ["Only we can do it" is not a sole-source justification](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#sole-source-justification) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-15 | [The first order is the cheapest marketing you will ever buy](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#land-and-expand) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-16 | [A pilot without success criteria is a free trial that never ends](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#paid-pilot-conversion) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-17 | [Teaming: when to bid as prime, and when to be the best subcontractor](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#teaming-prime-sub) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-18 | [Price to win: the award history already told you the number](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#price-to-win) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-19 | [Qualify on evidence, not on enthusiasm](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#evidence-qualification) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-20 | [Your biggest competitor is "no decision"](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#losing-to-no-decision) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-21 | [A sale is not finished until the cash arrives](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#payment-terms-cash) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-22 | [Winning the framework is not winning the work](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#framework-call-offs) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-23 | [Displacing an incumbent: you need a reason to change, not a better brochure](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#displacing-incumbent) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-24 | [Selling a technical product to people who will never read the datasheet](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#technical-to-approver) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-25 | [A reference that has not been checked is a rumour](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#references-evidence) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-26 | [Selling across borders: the price is only one of four numbers](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#cross-border-sales) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| SAL-27 | [Org charts show reporting lines. Power maps show who decides.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#account-power-map) | B2B + B2G | 29 Dec 2026 | | | | | | |
 
 ## PRS — PreSales
 
@@ -170,6 +220,16 @@ Each of these has: a 1080x1350 image for LinkedIn (`images/<ref>.png`), an inter
 | PRC-06 | [The lowest bid is not the lowest price until the last change order](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#change-orders) | B2B + B2G | 22 Dec 2026 | | | | | | |
 | PRC-07 | [Change orders, then cancellation: the money decides who was right](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#cancellation-after-change-orders) | B2B + B2G | 22 Dec 2026 | | | | | | |
 | PRC-08 | [The purchase order is not the whole contract: terms to check before you accept](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#purchase-order-terms) | B2B + B2G | 24 Dec 2026 | | | | | | |
+| PRC-09 | [You cannot negotiate what you have not counted](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#spend-analysis) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-10 | [One supplier for a critical item is a risk on your balance sheet](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#single-point-supplier) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-11 | [Stop buying item by item. Manage the category.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#category-management) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-12 | [Know what it should cost before the supplier tells you](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#should-cost) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-13 | [A framework that kills competition is worse than no framework](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#buyer-framework-design) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-14 | [An SLA without a remedy is a wish list](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#kpis-with-remedies) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-15 | [The evaluator who knew the bidder](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#evaluation-conflict-of-interest) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-16 | [Write the specification after you have asked the market](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#market-research-before-spec) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-17 | [Fixed price for five years is a bet. Make it a fair one.](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#price-adjustment-clauses) | B2B + B2G | 29 Dec 2026 | | | | | | |
+| PRC-18 | [Plan the exit on the day you sign](https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html#supplier-exit-plan) | B2B + B2G | 29 Dec 2026 | | | | | | |
 
 ## TPR — Technical Procurement
 
