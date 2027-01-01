@@ -1,5 +1,16 @@
 # Articles and LinkedIn tracker
 
+
+## Sites (from 1 Jan 2027, each site keeps its own articles)
+
+| Site | Categories | Articles page |
+|---|---|---|
+| B2G·B2B Consulting | PRC, PRW, GRW, BPR, PPE | https://uas-spk.github.io/B2G-B2B-Consulting-Services/articles.html |
+| Sales & Pre-Sales | SAL, PRS, SOM, CNM | https://uas-spk.github.io/Pre-Post-Technical-Sales-Consultancy/articles.html |
+| TechVerify | TEV, TCM, TPR | https://uas-spk.github.io/Tech-Verify/articles.html |
+
+Articles in SAL, PRS, SOM, CNM, TEV, TCM and TPR were moved to their site; their old links on this site redirect to the new pages. This tracker stays the single list of reference numbers for all three sites.
+
 Every article on the B2G·B2B Consulting site, with its reference number and LinkedIn results.
 
 **How to update:** click the pencil icon (top right of this file), fill in the LinkedIn columns for a post, then click **Commit changes**. New articles are added here with the next number in their category.
