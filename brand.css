@@ -1,0 +1,65 @@
+/* Umer Siddiqui brand layer. (c) 2027 Umer Siddiqui. All rights reserved. */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;600;700&display=swap');
+body.us-brand{font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+body.us-brand h1,body.us-brand h2{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.01em}
+.usb-wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.usb-bar{background:#fff;border-bottom:1px solid #E2E8F0;position:relative;z-index:20}
+.usb-bar .usb-wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px}
+.usb-id{display:flex;align-items:center;gap:12px;text-decoration:none;color:#0F172A}
+.usb-id b{display:block;font:700 19px 'Space Grotesk',sans-serif}
+.usb-id small{display:block;font-size:13px;color:#475569}
+.usb-sites{display:flex;flex-wrap:wrap;gap:6px}
+.usb-sites a{padding:9px 14px;border-radius:999px;font:600 14px Inter,sans-serif;color:#334155;text-decoration:none}
+.usb-sites a:hover{background:#F1F5F9}
+.usb-sites a[aria-current]{background:#E8F1FB;color:#0A66C2}
+.usb-ruler{background:#fff}
+.usb-ruler .usb-wrap>div{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-left:1px solid #0F172A}
+.usb-ruler span{border-right:1px solid #0F172A;border-bottom:1px solid #0F172A;text-align:center;font:11px 'JetBrains Mono',monospace;color:#475569;padding:2px 0}
+.usb-hero{background-color:#F7FAFE;background-image:linear-gradient(#0A66C214 1px,transparent 1px),linear-gradient(90deg,#0A66C214 1px,transparent 1px),linear-gradient(#0A66C20a 1px,transparent 1px),linear-gradient(90deg,#0A66C20a 1px,transparent 1px);background-size:96px 96px,96px 96px,24px 24px,24px 24px;border-bottom:1px solid #E2E8F0;color:#0F172A}
+.usb-hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
+.usb-kick{display:flex;align-items:center;gap:10px;font:13px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#0A66C2}
+.usb-hero h1{font:700 clamp(34px,5vw,54px)/1.05 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:14px 0 18px;color:#0F172A}
+.usb-hero p{font-size:18px;line-height:1.6;color:#475569;margin:0 0 24px;max-width:560px}
+.usb-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.usb-btn,.usb-btn2{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none}
+.usb-btn{background:#0A66C2;color:#fff!important}.usb-btn:hover{background:#004182}
+.usb-btn2{border:1.5px solid #0F172A;color:#0F172A!important}
+.usb-panel{background:#fff;border:1.5px solid #0F172A}
+.usb-draw{padding:12px 12px 2px;border-bottom:1px solid #CBD5E1}.usb-draw svg{display:block;width:100%;height:auto}
+.usb-gs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.usb-g{padding:12px 16px;border-right:1px solid #CBD5E1;border-bottom:1px solid #CBD5E1}
+.usb-g small{display:block;font:11px 'JetBrains Mono',monospace;letter-spacing:.1em;color:#475569}
+.usb-g b{display:block;font:700 24px 'Space Grotesk',sans-serif;margin:4px 0 8px;color:#0F172A}
+.usb-g i{display:block;height:6px;background:#E2E8F0;border-radius:3px}.usb-g em{display:block;height:6px;background:#0A66C2;border-radius:3px}
+.usb-tb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));font:12px 'JetBrains Mono',monospace;color:#0F172A}
+.usb-tb span{padding:10px 12px;border-right:1px solid #CBD5E1}.usb-tb span:last-child{border:0}.usb-tb .on{color:#0A66C2;font-weight:600}
+.usb-title{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1.5px solid #0F172A;padding:0!important;margin:32px auto 0;max-width:1152px;font:12px 'JetBrains Mono',monospace;color:#0F172A;background:#fff}
+.usb-title span{padding:10px 12px;border-right:1px solid #CBD5E1;border-bottom:1px solid #CBD5E1;overflow-wrap:anywhere}
+.usb-title small{display:block;color:#475569;font-size:11px}
+/* LinkedIn-style article cards */
+.usp{display:flex;flex-direction:column;background:#fff;border:1px solid #E0E0E0;border-radius:10px;overflow:hidden;color:#191919;text-align:left}
+.usp-head{display:flex;gap:10px;align-items:center;padding:12px 14px 0}
+.usp-av{flex:none;width:44px;height:44px;border-radius:50%;background:#0A66C2;color:#fff;display:flex;align-items:center;justify-content:center;font:700 15px 'Space Grotesk',sans-serif}
+.usp-head b{display:block;font-size:14.5px;line-height:1.3}.usp-head small{display:block;font-size:12px;color:#666;line-height:1.35}
+.usp-body{display:block;padding:10px 14px 12px;text-decoration:none;color:#191919!important}.usp-body b{font-size:15.5px;line-height:1.35}
+.usp-img{display:block;border-top:1px solid #E0E0E0;border-bottom:1px solid #E0E0E0}
+.usp-img img{display:block;width:100%;height:auto;aspect-ratio:1080/1350;object-fit:cover;object-position:top;margin:0;border:0;border-radius:0}
+.usp-act{display:grid;grid-template-columns:1fr 1fr;margin-top:auto}
+.usp-act a{min-height:44px;display:flex;align-items:center;justify-content:center;font:600 14px Inter,sans-serif;color:#666!important;text-decoration:none}
+.usp-act a+a{border-left:1px solid #E0E0E0}.usp-act a:hover{background:#F3F6F8}
+/* TechVerify recolour to the one brand */
+body.us-site3{--blue:#0A66C2;--blue-tint:#E8F1FB}
+body.us-site3 h1,body.us-site3 h2{font-family:'Space Grotesk',Inter,sans-serif!important}
+@media (max-width:640px){.usb-tb{grid-template-columns:1fr}.usb-tb span{border-right:0;border-bottom:1px solid #CBD5E1}.usb-ruler span:nth-child(n+5){display:none}.usb-ruler .usb-wrap>div{grid-template-columns:repeat(4,1fr)}}
+.usb-title{width:calc(100% - 48px);box-sizing:border-box;min-width:0}
+body.us-site3 main{overflow-x:clip}
+body.us-site3 nav.social{flex-wrap:wrap;max-width:100%}
+@media (max-width:640px){.usb-title{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* neutralise older card styles */
+.usp.cx-card,.usp.tvc{display:flex!important;flex-direction:column!important;padding:0!important;gap:0!important;grid-template-columns:none!important;background:#fff!important;border:1px solid #E0E0E0!important;border-radius:10px!important;box-shadow:none}
+.usp.cx-card:hover,.usp.tvc:hover{box-shadow:0 8px 22px #0A66C21a;transform:none}
+.usp .usp-av{color:#fff!important;font-size:15px!important}
+.usp small{letter-spacing:0!important;text-transform:none!important;font-weight:400!important;font-size:12px!important;color:#666!important;white-space:normal!important;overflow:visible!important}
+.usp .usp-head b{font-size:14.5px!important;color:#191919!important}
+.usp .usp-img img{width:100%!important;max-width:none!important;height:auto!important;aspect-ratio:1080/1350}
+.usp .usp-body b{display:block;color:#191919!important}
